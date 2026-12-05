@@ -1,8 +1,7 @@
 # Adaptive-EC
 
 Reference implementation and result package for the manuscript **Adaptive-EC: tree-structured,
-node-count-adaptive Reed–Solomon erasure coding for permissioned blockchains** (submitted to
-*Blockchain: Research and Applications*, manuscript BCRA-D-26-00824).
+node-count-adaptive Reed–Solomon erasure coding for permissioned blockchains.
 
 The package contains the prototype codec, a byte-accurate simulator, the scripts that drive every
 experiment in Section 4 of the paper, the raw and summarised results, and the ten data figures
