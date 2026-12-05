@@ -1,0 +1,271 @@
+method,exit_count,exit_fraction,metric,mean,std,ci95_low,ci95_high,n
+BFT-Store,0,0.0,storage_bytes,291271150.0,0.0,291271150.0,291271150.0,30
+BFT-Store,0,0.0,repair_latency_ms,0.0,0.0,0.0,0.0,30
+BFT-Store,0,0.0,read_latency_ms,1771.239845409484,156.43529050391555,1715.2612242814243,1827.2184665375435,30
+BFT-Store,0,0.0,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,0,0.0,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,5,0.1,storage_bytes,277564275.0,0.0,277564275.0,277564275.0,30
+BFT-Store,5,0.1,repair_latency_ms,29312.121451214745,565.1653191210594,29109.88335537406,29514.359547055432,30
+BFT-Store,5,0.1,read_latency_ms,1761.275300703453,158.71072909337587,1704.4824392956634,1818.0681621112426,30
+BFT-Store,5,0.1,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,5,0.1,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,10,0.2,storage_bytes,299593160.0,0.0,299593160.0,299593160.0,30
+BFT-Store,10,0.2,repair_latency_ms,29308.873795670672,566.6031167509185,29106.121200010144,29511.6263913312,30
+BFT-Store,10,0.2,read_latency_ms,1738.4933427634007,150.68844258278867,1684.5711669644038,1792.4155185623977,30
+BFT-Store,10,0.2,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,10,0.2,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,15,0.3,storage_bytes,282308950.0,0.0,282308950.0,282308950.0,30
+BFT-Store,15,0.3,repair_latency_ms,28537.078369051727,563.4851662936661,28335.441497130905,28738.71524097255,30
+BFT-Store,15,0.3,read_latency_ms,1734.2976162573634,141.51338433322562,1683.658632556043,1784.936599958684,30
+BFT-Store,15,0.3,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,15,0.3,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,20,0.4,storage_bytes,262144020.0,0.0,262144020.0,262144020.0,30
+BFT-Store,20,0.4,repair_latency_ms,28312.359791522227,446.58321730533027,28152.554976105213,28472.16460693924,30
+BFT-Store,20,0.4,read_latency_ms,1735.1217937466179,140.31711646819485,1684.9108811369833,1785.3327063562524,30
+BFT-Store,20,0.4,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,20,0.4,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,25,0.5,storage_bytes,291271125.0,0.0,291271125.0,291271125.0,30
+BFT-Store,25,0.5,repair_latency_ms,28130.569246833846,433.5704134266063,27975.420917915464,28285.717575752227,30
+BFT-Store,25,0.5,read_latency_ms,1755.372679662548,132.3711268395779,1708.0051506748252,1802.740208650271,30
+BFT-Store,25,0.5,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,25,0.5,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,30,0.6,storage_bytes,262144000.0,0.0,262144000.0,262144000.0,30
+BFT-Store,30,0.6,repair_latency_ms,26780.715984179078,436.5535279456495,26624.500181055195,26936.93178730296,30
+BFT-Store,30,0.6,read_latency_ms,1735.1637673904215,122.95223309513123,1691.1666843082703,1779.1608504725727,30
+BFT-Store,30,0.6,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,30,0.6,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,35,0.7,storage_bytes,224694870.0,0.0,224694870.0,224694870.0,30
+BFT-Store,35,0.7,repair_latency_ms,26204.35361899324,468.6164963155324,26036.664440821838,26372.04279716464,30
+BFT-Store,35,0.7,read_latency_ms,1762.9262179473449,121.37612436311267,1719.4931277678315,1806.3593081268582,30
+BFT-Store,35,0.7,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,35,0.7,read_success,1.0,0.0,1.0,1.0,30
+BFT-Store,40,0.8,storage_bytes,262144000.0,0.0,262144000.0,262144000.0,30
+BFT-Store,40,0.8,repair_latency_ms,25142.182485843085,428.3975866580456,24988.885195196857,25295.479776489312,30
+BFT-Store,40,0.8,read_latency_ms,1791.3099056903986,123.36056113473803,1747.1667069808116,1835.4531043999857,30
+BFT-Store,40,0.8,repair_success,1.0,0.0,1.0,1.0,30
+BFT-Store,40,0.8,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),0,0.0,storage_bytes,227951350.0,0.0,227951350.0,227951350.0,30
+Dynamic-EC (middle risk),0,0.0,repair_latency_ms,0.0,0.0,0.0,0.0,30
+Dynamic-EC (middle risk),0,0.0,read_latency_ms,1771.239845409484,156.43529050391555,1715.2612242814243,1827.2184665375435,30
+Dynamic-EC (middle risk),0,0.0,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),0,0.0,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),5,0.1,storage_bytes,224694900.0,0.0,224694900.0,224694900.0,30
+Dynamic-EC (middle risk),5,0.1,repair_latency_ms,23528.671535421723,442.16431429446544,23370.44797508245,23686.895095760996,30
+Dynamic-EC (middle risk),5,0.1,read_latency_ms,1761.275300703453,158.71072909337587,1704.4824392956634,1818.0681621112426,30
+Dynamic-EC (middle risk),5,0.1,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),5,0.1,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),10,0.2,storage_bytes,233016920.0,0.0,233016920.0,233016920.0,30
+Dynamic-EC (middle risk),10,0.2,repair_latency_ms,23829.247940052694,451.2311331208986,23667.77991988414,23990.71596022125,30
+Dynamic-EC (middle risk),10,0.2,read_latency_ms,1738.4933427634007,150.68844258278867,1684.5711669644038,1792.4155185623977,30
+Dynamic-EC (middle risk),10,0.2,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),10,0.2,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),15,0.3,storage_bytes,229376000.0,0.0,229376000.0,229376000.0,30
+Dynamic-EC (middle risk),15,0.3,repair_latency_ms,23262.191166604192,451.44931095885994,23100.645073933643,23423.73725927474,30
+Dynamic-EC (middle risk),15,0.3,read_latency_ms,1734.2976162573634,141.51338433322562,1683.658632556043,1784.936599958684,30
+Dynamic-EC (middle risk),15,0.3,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),15,0.3,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),20,0.4,storage_bytes,209715210.0,0.0,209715210.0,209715210.0,30
+Dynamic-EC (middle risk),20,0.4,repair_latency_ms,23247.086959271055,361.6532283265884,23117.673391635388,23376.500526906722,30
+Dynamic-EC (middle risk),20,0.4,read_latency_ms,1735.1217937466179,140.31711646819485,1684.9108811369833,1785.3327063562524,30
+Dynamic-EC (middle risk),20,0.4,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),20,0.4,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),25,0.5,storage_bytes,238312750.0,0.0,238312750.0,238312750.0,30
+Dynamic-EC (middle risk),25,0.5,repair_latency_ms,23357.884158064266,357.93804686765316,23229.80002661043,23485.9682895181,30
+Dynamic-EC (middle risk),25,0.5,read_latency_ms,1755.372679662548,132.3711268395779,1708.0051506748252,1802.740208650271,30
+Dynamic-EC (middle risk),25,0.5,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),25,0.5,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),30,0.6,storage_bytes,209715200.0,0.0,209715200.0,209715200.0,30
+Dynamic-EC (middle risk),30,0.6,repair_latency_ms,22357.22681327381,357.71673419318915,22229.221876088195,22485.231750459425,30
+Dynamic-EC (middle risk),30,0.6,read_latency_ms,1735.1637673904215,122.95223309513123,1691.1666843082703,1779.1608504725727,30
+Dynamic-EC (middle risk),30,0.6,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),30,0.6,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),35,0.7,storage_bytes,196608000.0,0.0,196608000.0,196608000.0,30
+Dynamic-EC (middle risk),35,0.7,repair_latency_ms,22782.394216425088,401.8739711935375,22638.58810527072,22926.200327579456,30
+Dynamic-EC (middle risk),35,0.7,read_latency_ms,1762.9262179473449,121.37612436311267,1719.4931277678315,1806.3593081268582,30
+Dynamic-EC (middle risk),35,0.7,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),35,0.7,read_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),40,0.8,storage_bytes,209715200.0,0.0,209715200.0,209715200.0,30
+Dynamic-EC (middle risk),40,0.8,repair_latency_ms,21506.60016533923,362.74666692159207,21376.795322917424,21636.405007761037,30
+Dynamic-EC (middle risk),40,0.8,read_latency_ms,1791.3099056903986,123.36056113473803,1747.1667069808116,1835.4531043999857,30
+Dynamic-EC (middle risk),40,0.8,repair_success,1.0,0.0,1.0,1.0,30
+Dynamic-EC (middle risk),40,0.8,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",0,0.0,storage_bytes,314572800.0,0.0,314572800.0,314572800.0,30
+"Filecoin (3 replicas, no PoRep)",0,0.0,repair_latency_ms,18891.408870291725,35.24660739659066,18878.79626558375,18904.0214749997,30
+"Filecoin (3 replicas, no PoRep)",0,0.0,read_latency_ms,9431.726149644604,26.2497881059954,9422.332956213992,9441.119343075217,30
+"Filecoin (3 replicas, no PoRep)",0,0.0,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",0,0.0,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",5,0.1,storage_bytes,283115520.0,0.0,283115520.0,283115520.0,30
+"Filecoin (3 replicas, no PoRep)",5,0.1,repair_latency_ms,20990.454300324138,39.16289710732321,20976.440295093053,21004.468305555223,30
+"Filecoin (3 replicas, no PoRep)",5,0.1,read_latency_ms,10479.695721827338,29.166431228883702,10469.258840237768,10490.132603416909,30
+"Filecoin (3 replicas, no PoRep)",5,0.1,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",5,0.1,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",10,0.2,storage_bytes,251658240.0,0.0,251658240.0,251658240.0,30
+"Filecoin (3 replicas, no PoRep)",10,0.2,repair_latency_ms,23614.26108786465,44.058259245738405,23598.49533197968,23630.026843749616,30
+"Filecoin (3 replicas, no PoRep)",10,0.2,read_latency_ms,11789.657687055756,32.812235132494166,11777.916195267491,11801.399178844022,30
+"Filecoin (3 replicas, no PoRep)",10,0.2,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",10,0.2,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",15,0.3,storage_bytes,220200960.0,0.0,220200960.0,220200960.0,30
+"Filecoin (3 replicas, no PoRep)",15,0.3,repair_latency_ms,26987.726957559604,50.352296280843895,26969.708950833923,27005.744964285284,30
+"Filecoin (3 replicas, no PoRep)",15,0.3,read_latency_ms,13473.894499492288,37.49969729427916,13460.47565173427,13487.313347250305,30
+"Filecoin (3 replicas, no PoRep)",15,0.3,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",15,0.3,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",20,0.4,storage_bytes,188743680.0,0.0,188743680.0,188743680.0,30
+"Filecoin (3 replicas, no PoRep)",20,0.4,repair_latency_ms,31485.6814504862,58.74434566098446,31464.660442639575,31506.702458332828,30
+"Filecoin (3 replicas, no PoRep)",20,0.4,read_latency_ms,15719.543582741006,43.74964684332556,15703.88826035665,15735.19890512536,30
+"Filecoin (3 replicas, no PoRep)",20,0.4,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",20,0.4,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",25,0.5,storage_bytes,157286400.0,0.0,157286400.0,157286400.0,30
+"Filecoin (3 replicas, no PoRep)",25,0.5,repair_latency_ms,37782.81774058345,70.49321479318132,37757.5925311675,37808.0429499994,30
+"Filecoin (3 replicas, no PoRep)",25,0.5,read_latency_ms,18863.45229928921,52.4995762119908,18844.665912427983,18882.238686150435,30
+"Filecoin (3 replicas, no PoRep)",25,0.5,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",25,0.5,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",30,0.6,storage_bytes,125829120.0,0.0,125829120.0,125829120.0,30
+"Filecoin (3 replicas, no PoRep)",30,0.6,repair_latency_ms,47228.5221757293,88.11651849147681,47196.99066395936,47260.05368749923,30
+"Filecoin (3 replicas, no PoRep)",30,0.6,read_latency_ms,23579.315374111513,65.62447026498833,23555.832390534983,23602.798357688043,30
+"Filecoin (3 replicas, no PoRep)",30,0.6,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",30,0.6,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",35,0.7,storage_bytes,94371840.00000001,0.0,94371840.00000001,94371840.00000001,30
+"Filecoin (3 replicas, no PoRep)",35,0.7,repair_latency_ms,62971.3629009724,117.48869132196891,62929.32088527915,63013.404916665655,30
+"Filecoin (3 replicas, no PoRep)",35,0.7,read_latency_ms,31439.08716548201,87.49929368665111,31407.7765207133,31470.39781025072,30
+"Filecoin (3 replicas, no PoRep)",35,0.7,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",35,0.7,read_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",40,0.8,storage_bytes,62914559.999999985,0.0,62914559.999999985,62914559.999999985,30
+"Filecoin (3 replicas, no PoRep)",40,0.8,repair_latency_ms,94457.0443514586,176.23303698295362,94393.98132791872,94520.10737499846,30
+"Filecoin (3 replicas, no PoRep)",40,0.8,read_latency_ms,47158.630748223026,131.24894052997666,47111.664781069965,47205.59671537609,30
+"Filecoin (3 replicas, no PoRep)",40,0.8,repair_success,1.0,0.0,1.0,1.0,30
+"Filecoin (3 replicas, no PoRep)",40,0.8,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),0,0.0,storage_bytes,314572800.0,0.0,314572800.0,314572800.0,30
+Sia (10/30),0,0.0,repair_latency_ms,11851.011150998525,3.5216655289066754,11849.750962330436,11852.271339666615,30
+Sia (10/30),0,0.0,read_latency_ms,9578.416545328979,2.6285299147086474,9577.475955262982,9579.357135394976,30
+Sia (10/30),0,0.0,repair_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),0,0.0,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),5,0.1,storage_bytes,283115520.0,0.0,283115520.0,283115520.0,30
+Sia (10/30),5,0.1,repair_latency_ms,13167.79016777614,3.9129616987851787,13166.38995814493,13169.19037740735,30
+Sia (10/30),5,0.1,read_latency_ms,10642.685050365533,2.9205887941207913,10641.639950292203,10643.730150438863,30
+Sia (10/30),5,0.1,repair_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),5,0.1,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),10,0.2,storage_bytes,251658240.0,0.0,251658240.0,251658240.0,30
+Sia (10/30),10,0.2,repair_latency_ms,14813.763938748156,4.402081911133321,14812.188702913043,14815.339174583269,30
+Sia (10/30),10,0.2,read_latency_ms,11973.020681661224,3.2856623933857,11971.844944078728,11974.19641924372,30
+Sia (10/30),10,0.2,repair_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),10,0.2,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),15,0.3,storage_bytes,220200960.0,0.0,220200960.0,220200960.0,30
+Sia (10/30),15,0.3,repair_latency_ms,16930.01592999789,5.030950755580962,16928.215660472048,16931.816199523735,30
+Sia (10/30),15,0.3,read_latency_ms,13683.452207612829,3.755042735297983,13682.108507518547,13684.79590770711,30
+Sia (10/30),15,0.3,repair_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),15,0.3,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),20,0.4,storage_bytes,188743680.0,0.0,188743680.0,188743680.0,30
+Sia (10/30),20,0.4,repair_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),20,0.4,read_latency_ms,15964.027575548302,4.380883191180981,15962.459925438308,15965.595225658295,30
+Sia (10/30),20,0.4,repair_success,0.0,0.0,0.0,0.0,30
+Sia (10/30),20,0.4,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),25,0.5,storage_bytes,157286400.0,0.0,157286400.0,157286400.0,30
+Sia (10/30),25,0.5,repair_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),25,0.5,read_latency_ms,19156.833090657958,5.257059829417295,19154.951910525964,19158.71427078995,30
+Sia (10/30),25,0.5,repair_success,0.0,0.0,0.0,0.0,30
+Sia (10/30),25,0.5,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),30,0.6,storage_bytes,125829120.0,0.0,125829120.0,125829120.0,30
+Sia (10/30),30,0.6,repair_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),30,0.6,read_latency_ms,23946.04136332245,6.5713247867714,23943.689888157456,23948.39283848744,30
+Sia (10/30),30,0.6,repair_success,0.0,0.0,0.0,0.0,30
+Sia (10/30),30,0.6,read_success,1.0,0.0,1.0,1.0,30
+Sia (10/30),35,0.7,storage_bytes,94371840.00000001,0.0,94371840.00000001,94371840.00000001,30
+Sia (10/30),35,0.7,repair_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),35,0.7,read_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),35,0.7,repair_success,0.0,0.0,0.0,0.0,30
+Sia (10/30),35,0.7,read_success,0.0,0.0,0.0,0.0,30
+Sia (10/30),40,0.8,storage_bytes,62914559.999999985,0.0,62914559.999999985,62914559.999999985,30
+Sia (10/30),40,0.8,repair_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),40,0.8,read_latency_ms,nan,nan,nan,nan,0
+Sia (10/30),40,0.8,repair_success,0.0,0.0,0.0,0.0,30
+Sia (10/30),40,0.8,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),0,0.0,storage_bytes,289262400.0,0.0,289262400.0,289262400.0,30
+Storj (29/80),0,0.0,repair_latency_ms,11176.027299700634,1.3672232076741209,11175.538054149369,11176.5165452519,30
+Storj (29/80),0,0.0,read_latency_ms,9522.921601627388,0.9623942084157626,9522.57721961106,9523.265983643716,30
+Storj (29/80),0,0.0,repair_success,1.0,0.0,1.0,1.0,30
+Storj (29/80),0,0.0,read_success,1.0,0.0,1.0,1.0,30
+Storj (29/80),5,0.1,storage_bytes,260336160.0,0.0,260336160.0,260336160.0,30
+Storj (29/80),5,0.1,repair_latency_ms,12417.808110778482,1.5191368974156474,12417.26450461041,12418.351716946554,30
+Storj (29/80),5,0.1,read_latency_ms,10581.024001808208,1.0693268982396675,10580.641355123398,10581.406648493017,30
+Storj (29/80),5,0.1,repair_success,1.0,0.0,1.0,1.0,30
+Storj (29/80),5,0.1,read_success,1.0,0.0,1.0,1.0,30
+Storj (29/80),10,0.2,storage_bytes,231409920.0,0.0,231409920.0,231409920.0,30
+Storj (29/80),10,0.2,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),10,0.2,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),10,0.2,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),10,0.2,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),15,0.3,storage_bytes,202483680.0,0.0,202483680.0,202483680.0,30
+Storj (29/80),15,0.3,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),15,0.3,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),15,0.3,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),15,0.3,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),20,0.4,storage_bytes,173557440.0,0.0,173557440.0,173557440.0,30
+Storj (29/80),20,0.4,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),20,0.4,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),20,0.4,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),20,0.4,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),25,0.5,storage_bytes,144631200.0,0.0,144631200.0,144631200.0,30
+Storj (29/80),25,0.5,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),25,0.5,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),25,0.5,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),25,0.5,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),30,0.6,storage_bytes,115704960.0,0.0,115704960.0,115704960.0,30
+Storj (29/80),30,0.6,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),30,0.6,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),30,0.6,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),30,0.6,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),35,0.7,storage_bytes,86778720.00000001,0.0,86778720.00000001,86778720.00000001,30
+Storj (29/80),35,0.7,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),35,0.7,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),35,0.7,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),35,0.7,read_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),40,0.8,storage_bytes,57852479.999999985,0.0,57852479.999999985,57852479.999999985,30
+Storj (29/80),40,0.8,repair_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),40,0.8,read_latency_ms,nan,nan,nan,nan,0
+Storj (29/80),40,0.8,repair_success,0.0,0.0,0.0,0.0,30
+Storj (29/80),40,0.8,read_success,0.0,0.0,0.0,0.0,30
+Tree-shaped Adaptive-EC,0,0.0,storage_bytes,291271150.0,0.0,291271150.0,291271150.0,30
+Tree-shaped Adaptive-EC,0,0.0,repair_latency_ms,0.0,0.0,0.0,0.0,30
+Tree-shaped Adaptive-EC,0,0.0,read_latency_ms,1461.4920693035654,5.685869159315238,1459.4574445432077,1463.526694063923,30
+Tree-shaped Adaptive-EC,0,0.0,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,0,0.0,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,5,0.1,storage_bytes,312816465.0,0.0,312816465.0,312816465.0,30
+Tree-shaped Adaptive-EC,5,0.1,repair_latency_ms,7122.00620984087,144.95835778271953,7070.13448087533,7173.8779388064095,30
+Tree-shaped Adaptive-EC,5,0.1,read_latency_ms,1493.7931708875078,7.647591427304304,1491.0565657284528,1496.5297760465628,30
+Tree-shaped Adaptive-EC,5,0.1,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,5,0.1,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,10,0.2,storage_bytes,299593160.0,0.0,299593160.0,299593160.0,30
+Tree-shaped Adaptive-EC,10,0.2,repair_latency_ms,12633.830874355861,251.74623055706112,12543.746298072749,12723.915450638973,30
+Tree-shaped Adaptive-EC,10,0.2,read_latency_ms,1571.8258019335415,9.49686757403602,1568.427453964117,1575.224149902966,30
+Tree-shaped Adaptive-EC,10,0.2,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,10,0.2,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,15,0.3,storage_bytes,282308950.0,0.0,282308950.0,282308950.0,30
+Tree-shaped Adaptive-EC,15,0.3,repair_latency_ms,12624.501469227012,251.44891570331149,12534.523283742934,12714.479654711091,30
+Tree-shaped Adaptive-EC,15,0.3,read_latency_ms,1672.4748702394395,8.572813514069605,1669.407184692529,1675.54255578635,30
+Tree-shaped Adaptive-EC,15,0.3,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,15,0.3,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,20,0.4,storage_bytes,309806580.0,0.0,309806580.0,309806580.0,30
+Tree-shaped Adaptive-EC,20,0.4,repair_latency_ms,7417.988753434883,119.2878781525397,7375.302918833489,7460.674588036277,30
+Tree-shaped Adaptive-EC,20,0.4,read_latency_ms,1734.7649936722119,10.426497147393624,1731.0339881450918,1738.495999199332,30
+Tree-shaped Adaptive-EC,20,0.4,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,20,0.4,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,25,0.5,storage_bytes,291271125.0,0.0,291271125.0,291271125.0,30
+Tree-shaped Adaptive-EC,25,0.5,repair_latency_ms,12678.401649211672,190.24469787457528,12610.324709349585,12746.478589073758,30
+Tree-shaped Adaptive-EC,25,0.5,read_latency_ms,1893.2035601391522,13.087894055002861,1888.520203459792,1897.8869168185124,30
+Tree-shaped Adaptive-EC,25,0.5,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,25,0.5,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,30,0.6,storage_bytes,262144000.0,0.0,262144000.0,262144000.0,30
+Tree-shaped Adaptive-EC,30,0.6,repair_latency_ms,12600.370599323078,210.1078835661236,12525.185840358015,12675.55535828814,30
+Tree-shaped Adaptive-EC,30,0.6,read_latency_ms,2140.7666961291293,17.400618641332787,2134.5400791351035,2146.993313123155,30
+Tree-shaped Adaptive-EC,30,0.6,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,30,0.6,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,35,0.7,storage_bytes,299593185.0,0.0,299593185.0,299593185.0,30
+Tree-shaped Adaptive-EC,35,0.7,repair_latency_ms,8105.96984388442,152.09942952164533,8051.54276217185,8160.39692559699,30
+Tree-shaped Adaptive-EC,35,0.7,read_latency_ms,2311.2391506696335,22.00836414768343,2303.3637034204676,2319.1145979187995,30
+Tree-shaped Adaptive-EC,35,0.7,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,35,0.7,read_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,40,0.8,storage_bytes,262144000.0,0.0,262144000.0,262144000.0,30
+Tree-shaped Adaptive-EC,40,0.8,repair_latency_ms,12774.954885491075,217.62411841268968,12697.080525851956,12852.829245130195,30
+Tree-shaped Adaptive-EC,40,0.8,read_latency_ms,2867.6351809511484,34.50776346677798,2855.2869632896413,2879.9833986126555,30
+Tree-shaped Adaptive-EC,40,0.8,repair_success,1.0,0.0,1.0,1.0,30
+Tree-shaped Adaptive-EC,40,0.8,read_success,1.0,0.0,1.0,1.0,30

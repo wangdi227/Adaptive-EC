@@ -1,0 +1,67 @@
+method,corrupt_nodes,corrupt_fraction,metric,mean,std,ci95_low,ci95_high,n
+BFT-Store,0,0.0,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,5,0.05,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,10,0.1,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,15,0.15,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,20,0.2,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,25,0.25,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,30,0.3,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,33,0.33,success_rate,1.0,0.0,1.0,1.0,3000
+BFT-Store,34,0.34,success_rate,0.0,0.0,0.0,0.0,3000
+BFT-Store,40,0.4,success_rate,0.0,0.0,0.0,0.0,3000
+BFT-Store,50,0.5,success_rate,0.0,0.0,0.0,0.0,3000
+Dynamic-EC (middle risk),0,0.0,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),5,0.05,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),10,0.1,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),15,0.15,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),20,0.2,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),25,0.25,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),30,0.3,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),33,0.33,success_rate,1.0,0.0,1.0,1.0,3000
+Dynamic-EC (middle risk),34,0.34,success_rate,0.0,0.0,0.0,0.0,3000
+Dynamic-EC (middle risk),40,0.4,success_rate,0.0,0.0,0.0,0.0,3000
+Dynamic-EC (middle risk),50,0.5,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),0,0.0,success_rate,1.0,0.0,1.0,1.0,3000
+Filecoin (reported 20% assumption),5,0.05,success_rate,1.0,0.0,1.0,1.0,3000
+Filecoin (reported 20% assumption),10,0.1,success_rate,1.0,0.0,1.0,1.0,3000
+Filecoin (reported 20% assumption),15,0.15,success_rate,1.0,0.0,1.0,1.0,3000
+Filecoin (reported 20% assumption),20,0.2,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),25,0.25,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),30,0.3,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),33,0.33,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),34,0.34,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),40,0.4,success_rate,0.0,0.0,0.0,0.0,3000
+Filecoin (reported 20% assumption),50,0.5,success_rate,0.0,0.0,0.0,0.0,3000
+Sia (10/30),0,0.0,success_rate,1.0,0.0,1.0,1.0,3000
+Sia (10/30),5,0.05,success_rate,0.593,0.49135677176472603,0.5754173468296556,0.6105826531703443,3000
+Sia (10/30),10,0.1,success_rate,0.319,0.46616674821968507,0.3023187436817934,0.3356812563182066,3000
+Sia (10/30),15,0.15,success_rate,0.165,0.3712424279543461,0.1517155044400949,0.1782844955599051,3000
+Sia (10/30),20,0.2,success_rate,0.08966666666666667,0.28575124405687,0.0794413776181378,0.09989195571519555,3000
+Sia (10/30),25,0.25,success_rate,0.053,0.22407082789147417,0.044981875739174386,0.06101812426082561,3000
+Sia (10/30),30,0.3,success_rate,0.021666666666666667,0.1456169300562102,0.016455927497013825,0.02687740583631951,3000
+Sia (10/30),33,0.33,success_rate,0.010666666666666666,0.10274438034001035,0.006990073794582772,0.01434325953875056,3000
+Sia (10/30),34,0.34,success_rate,0.013333333333333334,0.11471679128600375,0.00922832111023451,0.017438345556432158,3000
+Sia (10/30),40,0.4,success_rate,0.0033333333333333335,0.057648330408508086,0.0012704522300938468,0.00539621443657282,3000
+Sia (10/30),50,0.5,success_rate,0.0003333333333333333,0.018257418583505537,-0.00031998799484668456,0.0009866546615133513,3000
+Storj (29/80),0,0.0,success_rate,1.0,0.0,1.0,1.0,3000
+Storj (29/80),5,0.05,success_rate,0.16766666666666666,0.37363229150057803,0.15429665250953756,0.18103668082379576,3000
+Storj (29/80),10,0.1,success_rate,0.029333333333333333,0.16876724509383056,0.023294186001870137,0.03537248066479653,3000
+Storj (29/80),15,0.15,success_rate,0.006,0.07723981268029868,0.0032360595898119886,0.008763940410188012,3000
+Storj (29/80),20,0.2,success_rate,0.0006666666666666666,0.02581558386606181,-0.0002571151627292714,0.0015904484960626046,3000
+Storj (29/80),25,0.25,success_rate,0.0,0.0,0.0,0.0,3000
+Storj (29/80),30,0.3,success_rate,0.0,0.0,0.0,0.0,3000
+Storj (29/80),33,0.33,success_rate,0.0,0.0,0.0,0.0,3000
+Storj (29/80),34,0.34,success_rate,0.0,0.0,0.0,0.0,3000
+Storj (29/80),40,0.4,success_rate,0.0,0.0,0.0,0.0,3000
+Storj (29/80),50,0.5,success_rate,0.0,0.0,0.0,0.0,3000
+Tree-shaped Adaptive-EC,0,0.0,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,5,0.05,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,10,0.1,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,15,0.15,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,20,0.2,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,25,0.25,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,30,0.3,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,33,0.33,success_rate,1.0,0.0,1.0,1.0,3000
+Tree-shaped Adaptive-EC,34,0.34,success_rate,0.0,0.0,0.0,0.0,3000
+Tree-shaped Adaptive-EC,40,0.4,success_rate,0.0,0.0,0.0,0.0,3000
+Tree-shaped Adaptive-EC,50,0.5,success_rate,0.0,0.0,0.0,0.0,3000

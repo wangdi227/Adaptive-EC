@@ -1,0 +1,8 @@
+{
+  "algorithm": "sha256 (hashlib, single thread)",
+  "runs": 6,
+  "median_mib_s": 555.0969776033076,
+  "min_mib_s": 523.6338890996547,
+  "max_mib_s": 555.8358858675092,
+  "note": "reference figure for the digest cost comparison in Section 3.9"
+}

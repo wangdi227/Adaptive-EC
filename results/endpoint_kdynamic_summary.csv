@@ -1,0 +1,217 @@
+comparison_scope,method,failure_mode,block_size_mib,metric,mean,std,ci95_low,ci95_high,sample_count
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,1,latency_ms,392.17764989007264,122.0686214911468,223.00228053239906,561.3530192477463,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,1,network_bytes,873818.0,0.0,873818.0,873818.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,1,bytes_read,262144.0,0.0,262144.0,262144.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,1,bytes_written,611674.0,0.0,611674.0,611674.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,1,fingerprint_bytes,873818.0,0.0,873818.0,873818.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,1,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,1,latency_ms,1067.180950078182,214.09079073418906,770.4717044416228,1363.890195714741,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,1,network_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,1,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,1,bytes_written,2446682.0,0.0,2446682.0,2446682.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,1,fingerprint_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,1,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,1,latency_ms,754.0532500715926,212.68803232172465,459.28809268350665,1048.8184074596786,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,1,network_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,1,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,1,bytes_written,2446682.0,0.0,2446682.0,2446682.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,1,fingerprint_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,1,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,1,latency_ms,364.3486499786377,111.71021407559053,209.5290370723556,519.1682628849198,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,1,network_bytes,1660250.0,0.0,1660250.0,1660250.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,1,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,1,bytes_written,611674.0,0.0,611674.0,611674.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,1,fingerprint_bytes,1660250.0,0.0,1660250.0,1660250.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,1,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,1,latency_ms,673.1502499897033,95.1237518736919,541.3178784814639,804.9826214979427,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,1,network_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,1,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,1,bytes_written,2446682.0,0.0,2446682.0,2446682.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,1,fingerprint_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,1,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,1,latency_ms,751.9257998792455,38.82299080982365,698.1208684432185,805.7307313152725,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,1,network_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,1,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,1,bytes_written,2446682.0,0.0,2446682.0,2446682.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,1,fingerprint_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,1,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,1,latency_ms,720.1070999726653,116.17990678723383,559.0929228436489,881.1212771016817,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,1,network_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,1,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,1,bytes_written,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,1,fingerprint_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,1,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,1,latency_ms,588.1679998710752,210.83703904726048,295.9681411409146,880.3678586012356,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,1,network_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,1,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,1,bytes_written,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,1,fingerprint_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,1,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,1,latency_ms,744.0134000498801,531.181018249,7.847595436635288,1480.179204663125,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,1,network_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,1,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,1,bytes_written,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,1,fingerprint_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,1,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,1,latency_ms,403.4838000079617,279.75746415145477,15.766860550092701,791.2007394658307,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,1,network_bytes,1153438.0,0.0,1153438.0,1153438.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,1,bytes_read,1048580.0,0.0,1048580.0,1048580.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,1,bytes_written,104858.0,0.0,104858.0,104858.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,1,fingerprint_bytes,1153438.0,0.0,1153438.0,1153438.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,1,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,1,latency_ms,277.1314501296729,48.90894980134886,209.3483495550571,344.9145507042887,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,1,network_bytes,1084740.0,0.0,1084740.0,1084740.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,1,bytes_read,1048582.0,0.0,1048582.0,1048582.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,1,bytes_written,36158.0,0.0,36158.0,36158.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,1,fingerprint_bytes,1084740.0,0.0,1084740.0,1084740.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,1,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,1,latency_ms,292.407950037159,1.872347897224529,289.81305592588245,295.0028441484356,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,1,network_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,1,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,1,bytes_written,1048576.0,0.0,1048576.0,1048576.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,1,fingerprint_bytes,2097152.0,0.0,2097152.0,2097152.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,1,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,4,latency_ms,620.7497998839244,64.68132010565989,531.1077109855047,710.3918887823442,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,4,network_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,4,bytes_read,1048576.0,0.0,1048576.0,1048576.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,4,bytes_written,2446682.0,0.0,2446682.0,2446682.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,4,fingerprint_bytes,3495258.0,0.0,3495258.0,3495258.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,4,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,4,latency_ms,2125.5204000044614,89.70370765567817,2001.1996885061117,2249.841111502811,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,4,network_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,4,bytes_read,4194304.0,0.0,4194304.0,4194304.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,4,bytes_written,9786714.0,0.0,9786714.0,9786714.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,4,fingerprint_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,4,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,4,latency_ms,2233.3837499609217,298.8060016806571,1819.267369493063,2647.5001304287807,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,4,network_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,4,bytes_read,4194304.0,0.0,4194304.0,4194304.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,4,bytes_written,9786714.0,0.0,9786714.0,9786714.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,4,fingerprint_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,4,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,4,latency_ms,1132.7791501535103,70.67935336253412,1034.824364025812,1230.7339362812086,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,4,network_bytes,6640986.0,0.0,6640986.0,6640986.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,4,bytes_read,4194304.0,0.0,4194304.0,4194304.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,4,bytes_written,2446682.0,0.0,2446682.0,2446682.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,4,fingerprint_bytes,6640986.0,0.0,6640986.0,6640986.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,4,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,4,latency_ms,2044.4767499575391,187.26909939741043,1784.9397889201482,2304.01371099493,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,4,network_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,4,bytes_read,4194304.0,0.0,4194304.0,4194304.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,4,bytes_written,9786714.0,0.0,9786714.0,9786714.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,4,fingerprint_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,4,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,4,latency_ms,1961.5263001760468,61.500046674827004,1876.2931502917204,2046.7594500603732,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,4,network_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,4,bytes_read,4194304.0,0.0,4194304.0,4194304.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,4,bytes_written,9786714.0,0.0,9786714.0,9786714.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,4,fingerprint_bytes,13981018.0,0.0,13981018.0,13981018.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,4,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,4,latency_ms,1271.2659500539303,23.706532811096928,1238.4109755689599,1304.1209245389007,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,4,network_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,4,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,4,bytes_written,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,4,fingerprint_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,4,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,4,latency_ms,1203.8714500376955,51.017400721936625,1133.1662392687836,1274.5766608066074,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,4,network_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,4,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,4,bytes_written,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,4,fingerprint_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,4,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,4,latency_ms,1467.8869500057772,45.60393272937961,1404.6842852307445,1531.0896147808098,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,4,network_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,4,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,4,bytes_written,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,4,fingerprint_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,4,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,4,latency_ms,1009.6754500409588,166.28231161107234,779.2241584574689,1240.1267416244486,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,4,network_bytes,4613741.0,0.0,4613741.0,4613741.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,4,bytes_read,4194310.0,0.0,4194310.0,4194310.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,4,bytes_written,419431.0,0.0,419431.0,419431.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,4,fingerprint_bytes,4613741.0,0.0,4613741.0,4613741.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,4,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,4,latency_ms,973.6285500694066,403.8998883963547,413.86215008649083,1533.3949500523224,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,4,network_bytes,4338960.0,0.0,4338960.0,4338960.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,4,bytes_read,4194328.0,0.0,4194328.0,4194328.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,4,bytes_written,144632.0,0.0,144632.0,144632.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,4,fingerprint_bytes,4338960.0,0.0,4338960.0,4338960.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,4,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,4,latency_ms,979.4462501304224,27.528020657441218,941.2950610244977,1017.5974392363471,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,4,network_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,4,bytes_read,4194304.0,0.0,4194304.0,4194304.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,4,bytes_written,4194304.0,0.0,4194304.0,4194304.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,4,fingerprint_bytes,8388608.0,0.0,8388608.0,8388608.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,4,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,8,latency_ms,1214.925649925135,137.26759890335467,1024.6859596456782,1405.165340204592,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,8,network_bytes,6990509.0,0.0,6990509.0,6990509.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,8,bytes_read,2097152.0,0.0,2097152.0,2097152.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,8,bytes_written,4893357.0,0.0,4893357.0,4893357.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,8,fingerprint_bytes,6990509.0,0.0,6990509.0,6990509.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,graceful,8,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,8,latency_ms,3762.3654999770224,175.47788154931249,3519.1700328490506,4005.5609671049942,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,8,network_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,8,bytes_read,8388608.0,0.0,8388608.0,8388608.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,8,bytes_written,19573421.0,0.0,19573421.0,19573421.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,8,fingerprint_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,graceful,8,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,8,latency_ms,3717.7204999607056,23.508471928326333,3685.1400188106213,3750.30098111079,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,8,network_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,8,bytes_read,8388608.0,0.0,8388608.0,8388608.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,8,bytes_written,19573421.0,0.0,19573421.0,19573421.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,8,fingerprint_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),graceful,8,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,8,latency_ms,2090.6249498948455,187.89347450041583,1830.2226650143707,2351.0272347753203,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,8,network_bytes,13281965.0,0.0,13281965.0,13281965.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,8,bytes_read,8388608.0,0.0,8388608.0,8388608.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,8,bytes_written,4893357.0,0.0,4893357.0,4893357.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,8,fingerprint_bytes,13281965.0,0.0,13281965.0,13281965.0,2
+shrinking permissioned membership,Adaptive-EC tree repair,abrupt,8,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,8,latency_ms,3677.5665499735624,81.0760857635492,3565.2028926505573,3789.9302072965675,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,8,network_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,8,bytes_read,8388608.0,0.0,8388608.0,8388608.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,8,bytes_written,19573421.0,0.0,19573421.0,19573421.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,8,fingerprint_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,BFT-Store-style full re-encode,abrupt,8,success,1.0,0.0,1.0,1.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,8,latency_ms,3896.231000078842,44.21821530851214,3834.9488063768576,3957.5131937808264,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,8,network_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,8,bytes_read,8388608.0,0.0,8388608.0,8388608.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,8,bytes_written,19573421.0,0.0,19573421.0,19573421.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,8,fingerprint_bytes,27962029.0,0.0,27962029.0,27962029.0,2
+shrinking permissioned membership,Dynamic-EC (middle risk),abrupt,8,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,8,latency_ms,2348.4888500534,8.614893873150935,2336.549435688233,2360.4282644185664,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,8,network_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,8,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,8,bytes_written,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,8,fingerprint_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,Adaptive-EC tree repair,initial_write,8,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,8,latency_ms,2548.854499938898,462.892746481631,1907.3296723262797,3190.379327551516,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,8,network_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,8,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,8,bytes_written,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,8,fingerprint_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,BFT-Store-style full re-encode,initial_write,8,success,1.0,0.0,1.0,1.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,8,latency_ms,2327.337999944575,110.06442326981379,2174.7992948100987,2479.8767050790516,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,8,network_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,8,bytes_read,0.0,0.0,0.0,0.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,8,bytes_written,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,8,fingerprint_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+initial permissioned write,Dynamic-EC (middle risk),initial_write,8,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,8,latency_ms,1771.607149974443,74.96937010770843,1667.7068132330835,1875.5074867158025,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,8,network_bytes,9227471.0,0.0,9227471.0,9227471.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,8,bytes_read,8388610.0,0.0,8388610.0,8388610.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,8,bytes_written,838861.0,0.0,838861.0,838861.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,8,fingerprint_bytes,9227471.0,0.0,9227471.0,9227471.0,2
+native replacement-node repair,Sia-style RS repair (10/30),abrupt,8,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,8,latency_ms,1492.2095499932766,103.68045115648917,1348.5184162251983,1635.900683761355,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,8,network_bytes,8677890.0,0.0,8677890.0,8677890.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,8,bytes_read,8388627.0,0.0,8388627.0,8388627.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,8,bytes_written,289263.0,0.0,289263.0,289263.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,8,fingerprint_bytes,8677890.0,0.0,8677890.0,8677890.0,2
+native replacement-node repair,Storj-style RS repair (29/80),abrupt,8,success,1.0,0.0,1.0,1.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,8,latency_ms,1932.9184000380337,20.74792710784767,1904.1637685119392,1961.6730315641282,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,8,network_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,8,bytes_read,8388608.0,0.0,8388608.0,8388608.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,8,bytes_written,8388608.0,0.0,8388608.0,8388608.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,8,fingerprint_bytes,16777216.0,0.0,16777216.0,16777216.0,2
+native replacement-node repair,Filecoin-style replica copy (no PoRep),abrupt,8,success,1.0,0.0,1.0,1.0,2
