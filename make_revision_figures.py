@@ -121,7 +121,7 @@ def fig_tradeoff() -> None:
     ax.legend([h1, h2], [h1.get_label(), h2.get_label()], loc="upper center", ncol=2,
               fontsize=6.2, handlelength=1.5, columnspacing=1.4,
               bbox_to_anchor=(0.46, 1.0), borderaxespad=0.2)
-    ax.text(0.87, 0.06, "(a)", transform=ax.transAxes, fontsize=8, color=GREY)
+    ax.set_title("(a)", loc="left", fontsize=8, color=GREY, pad=2.0)
 
     ax = axes[1]
     ax.plot(df.k, df.cost_over_min, color=ORANGE, marker="o", ms=2.0, lw=1.1)
@@ -131,7 +131,7 @@ def fig_tradeoff() -> None:
     ax.set_xlim(2, 18.6)
     ax.axvline(chosen_k, color=GREY, lw=0.7, ls=":")
     clean(ax)
-    ax.text(0.06, 0.9, "(b)", transform=ax.transAxes, fontsize=8, color=GREY)
+    ax.set_title("(b)", loc="left", fontsize=8, color=GREY, pad=2.0)
 
     fig.tight_layout(pad=0.25, w_pad=2.2)
     fig.savefig(OUT / "Fig12.pdf")
@@ -163,17 +163,17 @@ def fig_churn() -> None:
             curve = sel.groupby("event")["bytes_saved"].mean() * 100
             ax.plot(curve.index, curve.values, color=colour, ls=style, marker=marker,
                     ms=2.2, lw=1.0, label=rf"{concurrency} failure(s)")
-    ax.set_xlabel("Membership event")
+    ax.set_xlabel("Churn event")
     ax.set_ylabel("Network bytes saved (%)")
     ax.set_xticks([1, 2, 4, 6, 8])
     ax.set_ylim(25, 90)
     clean(ax)
     ax.legend(loc="lower left", fontsize=5.4, handlelength=1.6)
-    ax.text(0.03, 0.94, "(a)", transform=ax.transAxes, fontsize=8, color=GREY)
+    ax.set_title("(a)", loc="left", fontsize=8, color=GREY, pad=2.0)
 
     ax = axes[1]
     ax.plot(depth.index, depth.tree_depth, color=BLUE, marker="o", ms=3.0, lw=1.1, label="Depth $D$")
-    ax.set_xlabel("Membership event")
+    ax.set_xlabel("Churn event")
     ax.set_ylabel("Tree depth $D$")
     ax.set_xticks([1, 2, 4, 6, 8])
     ax.set_ylim(-0.2, 4.6)
@@ -189,7 +189,7 @@ def fig_churn() -> None:
     lines = ax.get_lines()[:1] + ax2.get_lines()[:2]
     ax.legend(lines, [line.get_label() for line in lines], loc="lower left", fontsize=5.2,
               handlelength=1.4)
-    ax.text(0.03, 0.94, "(b)", transform=ax.transAxes, fontsize=8, color=GREY)
+    ax.set_title("(b)", loc="left", fontsize=8, color=GREY, pad=2.0)
 
     fig.tight_layout(pad=0.3, w_pad=0.9)
     fig.savefig(OUT / "Fig13.pdf")

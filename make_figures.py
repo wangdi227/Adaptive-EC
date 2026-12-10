@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from model import MIB, adaptive_k, k_opt_real, k_security_bound
+from model import MIB, K_PIPELINE_W, adaptive_k, k_opt_real, k_security_bound
 
 HERE = Path(__file__).resolve().parent
 RESULTS = HERE / "results"
@@ -78,6 +78,9 @@ def _clean(ax):
     ax.grid(axis="y", color="#DDDDDD", linewidth=0.45)
     ax.set_axisbelow(True)
 
+
+def _panel(ax, tag):
+    ax.set_title(tag, loc="left", fontsize=8, color="#555555", pad=2.0)
 
 ADAPTIVE = "Tree-shaped Adaptive-EC"
 
@@ -146,42 +149,44 @@ def fig_k_selection() -> None:
 
     # (a) unconstrained optimum versus the security bound at n = 100
     ax = axes[0]
-    sizes = np.logspace(np.log10(0.25), np.log10(200), 120)
+    sizes = np.logspace(np.log10(0.05), np.log10(200), 160)
     kap = np.array([k_opt_real(100, s * MIB) for s in sizes])
     kk = np.array([adaptive_k(100, int(s * MIB)) for s in sizes])
     ax.plot(sizes, kap, color="#0072B2", lw=1.1, ls=(0, (3, 2)), label=r"$\kappa(S)$ (unconstrained)")
     ax.plot(sizes, kk, color="#009E73", lw=1.6, label=r"$k=\min(\kappa,k_{\rm sec})$")
     ax.axhline(k_security_bound(100), color="#D55E00", lw=0.9, ls="-.", label=r"$k_{\rm sec}(100)$")
-    ax.axvline(1.73, color="#888888", lw=0.6, ls=":")
-    ax.text(1.85, 6, r"$S^{*}\!\approx\!1.7$ MiB", fontsize=6.5, color="#555555")
+    ax.axvline(0.22, color="#888888", lw=0.6, ls=":")
+    ax.text(0.24, 6, r"$S^{*}\!\approx\!0.22$ MiB", fontsize=6.5, color="#555555")
     ax.set_xscale("log")
-    ax.set_xlim(0.25, 200)
+    ax.set_xlim(0.05, 200)
     ax.set_ylim(0, 70)
     ax.set_ylabel("Data shards $k$")
     _clean(ax)
-    ax.legend(loc="upper left", handlelength=1.8)
+    ax.legend(loc="lower right", handlelength=1.8)
 
     # (b) sensitivity to the weight ratio at n = 100
     ax = axes[1]
     ratios = [(0.5, "0.50"), (0.1, "0.10"), (0.05, "0.05"), (0.02, "0.02")]
     colors = ["#009E73", "#56B4E9", "#0072B2", "#6A3D9A"]
     sec = k_security_bound(100)
-    grid = np.logspace(np.log10(1), np.log10(200), 160)
+    grid = np.logspace(np.log10(0.01), np.log10(20), 200)
     for (r, lab), col in zip(ratios, colors):
         vals = []
         for s in grid:
             a = r * 100 * s
             d = 1.5 * s * MIB / (1e9 / 8)
-            kappa = np.sqrt(max(a - d, 0) / (1.5 * 0.1)) if a > d else np.inf
+            num = K_PIPELINE_W * (a - d)
+            kappa = np.sqrt(max(num, 0) / (1.5 * 0.1)) if num > 0 else np.inf
             vals.append(min(sec, max(1, round(kappa if np.isfinite(kappa) else sec))))
         ax.plot(grid, vals, color=col, lw=1.3, label=r"$C_A/C_B=$" + lab)
     ax.axhline(sec, color="#D55E00", lw=0.9, ls="-.")
     ax.set_xscale("log")
-    ax.set_xlim(1, 200)
-    ax.set_ylim(0, 40)
+    ax.set_xlim(0.01, 20)
+    ax.set_ylim(0, 46)
     ax.set_ylabel("Data shards $k$")
     _clean(ax)
-    ax.legend(loc="lower right", handlelength=1.8, ncol=2, columnspacing=0.8)
+    ax.legend(loc="upper left", handlelength=1.8, ncol=1, columnspacing=0.8,
+              frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
     fig.supxlabel(r"Object size $S$ (MiB), $n=100$", fontsize=8)
     fig.tight_layout(h_pad=1.0, rect=(0, 0.03, 1, 1))
     fig.tight_layout(h_pad=1.0)
@@ -218,6 +223,8 @@ def fig_storage() -> None:
     fig.legend(handles, labels, loc="upper center", ncol=6, frameon=False,
                fontsize=6.2, handlelength=1.5, columnspacing=1.2,
                bbox_to_anchor=(0.5, 1.0), borderaxespad=0.0)
+    _panel(axes[0], "(a)")
+    _panel(axes[1], "(b)")
     fig.tight_layout(rect=(0, 0, 1, 0.9), w_pad=1.6)
     fig.savefig(OUT / "Fig7.pdf")
     fig.savefig(OUT / "Fig7.png", dpi=400)
@@ -249,6 +256,8 @@ def fig_latency(metric: str, stem: str, ylabel: str) -> None:
     ax.set_ylabel(ylabel)
     _clean(ax)
     axes[0].legend(loc="upper left", handlelength=1.5, ncol=2, columnspacing=0.8)
+    _panel(axes[0], "(a)")
+    _panel(axes[1], "(b)")
     fig.tight_layout(w_pad=1.6)
     fig.savefig(OUT / stem)
     fig.savefig(OUT / (stem.replace(".pdf", ".png")), dpi=400)
@@ -288,6 +297,8 @@ def fig_repair(mode: str, stem: str) -> None:
     axes[0].set_ylabel("Repair latency (s)")
     axes[1].set_ylabel("Network overhead (MiB)")
     axes[0].legend(loc="upper left", handlelength=1.2)
+    _panel(axes[0], "(a)")
+    _panel(axes[1], "(b)")
     fig.tight_layout(w_pad=1.6)
     fig.savefig(OUT / stem)
     fig.savefig(OUT / (stem.replace(".pdf", ".png")), dpi=400)

@@ -1,11 +1,11 @@
 # Adaptive-EC
 
 Reference implementation and result package for the manuscript **Adaptive-EC: tree-structured,
-node-count-adaptive Reed–Solomon erasure coding for permissioned blockchains.
+node-count-adaptive Reed–Solomon erasure coding for permissioned blockchains**.
 
 The package contains the prototype codec, a byte-accurate simulator, the scripts that drive every
-experiment in Section 4 of the paper, the raw and summarised results, and the ten data figures
-(Figs. 5–14). Every one of those figures and both tables of Section 4 can be regenerated from this
+experiment in Section 4 of the paper, the raw and summarised results, and the nine data figures
+(Figs. 4–12). Every one of those figures and both tables of Section 4 can be regenerated from this
 directory, and the mapping from a figure to its script and its input file is given below.
 
 Contents: [Requirements](#requirements) · [Quick start](#quick-start) · [Full reproduction](#full-reproduction) ·
@@ -28,7 +28,7 @@ host. Everything runs on a single core apart from those node processes.
 
 ## Quick start
 
-Redraw all ten figures and print the numbers of Tables 4 and 5, from the results shipped in
+Redraw the manuscript data figures and print the numbers of Tables 4 and 5, from the results shipped in
 `results/` — about 15 s:
 
 ```bash
@@ -50,12 +50,12 @@ The chain, with the wall-clock time each step took on that machine:
 | --- | --- | --- |
 | Calibrate the host: encode, decode and fingerprint throughput | `microbench.py` | 9 s |
 | Byzantine retrieval and churn sweeps, 100 nodes | `run_experiments.py` | 18 s |
-| Block-size, node-count and BFT-comparison sweeps, churn scaling | `run_scaling_experiments.py` | 4 s |
+| Block-size, node-count and BFT-comparison sweeps | `run_scaling_experiments.py` | 4 s |
 | Repair of one shard on 8 nodes, 1/4/8 MiB, graceful and abrupt | `run_endpoint_kdynamic.py 1,4,8 2` | 235 s |
 | `K(n,S)` on the grid and the level profile | `k_table.py` | <1 s |
-| Sensitivity, storage trade-off, repeated and Byzantine churn | `run_revision_experiments.py` | 161 s |
-| Figs. 5–11 | `make_figures.py` | 8 s |
-| Figs. 12–14 | `make_revision_figures.py` | 5 s |
+| Sensitivity, storage trade-off, repeated and Byzantine churn (`churn_scaling_*`, the data of Fig. 9) | `run_revision_experiments.py` | 161 s |
+| Core data figures | `make_figures.py` | 8 s |
+| Churn and storage-tradeoff figures | `make_revision_figures.py` | 5 s |
 | Print the numbers of Tables 4–5 and of the repair paragraph | `check_numbers.py` | 2 s |
 
 Each script also runs on its own, from any working directory; by default
@@ -78,18 +78,19 @@ paper reads those files, which is why they are not shipped. Use it with
 ├── local_cluster.py               loopback-TCP node harness: one directory and one port per node
 ├── microbench.py                  measures the three throughputs -> results/calibration.json
 ├── run_experiments.py             Byzantine retrieval and churn sweeps
-├── run_scaling_experiments.py     block-size, node-count and BFT-comparison sweeps, churn scaling
+├── run_scaling_experiments.py     block-size, node-count and BFT-comparison sweeps
 ├── run_endpoint_kdynamic.py       repair cost against the k-dynamic bound (wall clock)
 ├── run_endpoint_experiments.py    optional jittered 8-node harness (not used by any figure)
-├── run_revision_experiments.py    sensitivity, storage trade-off, repeated and Byzantine churn
+├── run_revision_experiments.py    sensitivity, storage trade-off, repeated and Byzantine churn -> churn_scaling_*
 ├── k_table.py                     K(n,S) on the grid and the level profile -> results/k_table.json
-├── make_figures.py                Figs. 5–11
-├── make_revision_figures.py       Figs. 12–14
+├── make_figures.py                core data figures
+├── _fig6.py                       Fig. 4, the shard-count selection panels
+├── make_revision_figures.py       churn and storage-tradeoff figures
 ├── make_schematics.py             early matplotlib sketches of Figs. 1–3 (not the artwork in the paper)
 ├── check_numbers.py               prints Tables 4–5 and the repair paragraph
 ├── run_all.py                     the whole chain, or --quick for the figures only
 ├── results/                       raw and summarised results (CSV/JSON)
-├── figures/                       the ten data figures as the scripts draw them (PDF for LaTeX, PNG for reading)
+├── figures/                       data figures as the scripts draw them (PDF for LaTeX, PNG for reading); Fig11 is supplementary sensitivity output
 ├── MANIFEST.sha256                SHA-256 of every shipped file
 ├── requirements.txt
 └── LICENSE
@@ -97,26 +98,26 @@ paper reads those files, which is why they are not shipped. Use it with
 
 ## Figure map
 
-The file names predate the numbering of the manuscript, so they do not follow it: `Fig7.pdf` is
-Fig. 11 in the paper, and `Fig8(a)/Fig8(b)` are Figs. 7 and 8. The table is the authoritative
-mapping.
+The file names predate the numbering of the manuscript, so they do not follow it. The table is the
+authoritative mapping for the current manuscript.
 
 | Paper | File in `figures/` | Function | Input |
 | --- | --- | --- | --- |
-| Fig. 5, BFT comparison | `Fig5.pdf` | `make_figures.fig_bft` | `results/byzantine_systems_summary.csv` |
-| Fig. 6, shard-count selection | `Fig6.pdf` | `make_figures.fig_k_selection` | closed form in `model.py`, no file |
-| Fig. 7, write latency | `Fig8a.pdf` | `make_figures.fig_latency` | `results/scaling_summary.csv` |
-| Fig. 8, read latency | `Fig8b.pdf` | `make_figures.fig_latency` | `results/scaling_summary.csv` |
-| Fig. 9, graceful repair | `Fig9.pdf` | `make_figures.fig_repair` | `results/endpoint_kdynamic_summary.csv` |
-| Fig. 10, abrupt repair | `Fig10.pdf` | `make_figures.fig_repair` | `results/endpoint_kdynamic_summary.csv` |
-| Fig. 11, storage efficiency | `Fig7.pdf` | `make_figures.fig_storage` | `results/scaling_summary.csv` |
-| Fig. 12, sensitivity | `Fig11.pdf` | `make_revision_figures.fig_sensitivity` | `results/sensitivity_summary.csv` |
-| Fig. 13, storage against repair cost | `Fig12.pdf` | `make_revision_figures.fig_tradeoff` | `results/storage_tradeoff.csv` |
-| Fig. 14, repeated and concurrent churn | `Fig13.pdf` | `make_revision_figures.fig_churn` | `results/churn_scaling_raw.csv` |
+| Fig. 4, shard-count selection | `Fig6.pdf` | `_fig6.py` | closed form in `model.py`, no file |
+| Fig. 5, write latency | `Fig8a.pdf` | `make_figures.fig_latency` | `results/scaling_summary.csv` |
+| Fig. 6, read latency | `Fig8b.pdf` | `make_figures.fig_latency` | `results/scaling_summary.csv` |
+| Fig. 7, graceful repair | `Fig9.pdf` | `make_figures.fig_repair` | `results/endpoint_kdynamic_summary.csv` |
+| Fig. 8, abrupt repair | `Fig10.pdf` | `make_figures.fig_repair` | `results/endpoint_kdynamic_summary.csv` |
+| Fig. 9, repeated and concurrent churn | `Fig13.pdf` | `make_revision_figures.fig_churn` | `results/churn_scaling_raw.csv` |
+| Fig. 10, storage efficiency | `Fig7.pdf` | `make_figures.fig_storage` | `results/scaling_summary.csv` |
+| Fig. 11, storage against repair cost | `Fig12.pdf` | `make_revision_figures.fig_tradeoff` | `results/storage_tradeoff.csv` |
+| Fig. 12, BFT comparison | `Fig5.pdf` | `make_figures.fig_bft` | `results/byzantine_systems_summary.csv` |
 
-Figs. 1–4 are schematics. Fig. 1 was drawn for the manuscript; Figs. 2–4 are vector graphics exported
-from Visio and are not produced by any script here. `make_schematics.py` holds earlier matplotlib
-sketches of the same layouts and is kept only for provenance.
+Figs. 1–3 are schematics. Fig. 1 was drawn for the manuscript; Figs. 2–3 are PDF exports of Visio
+drawings and are not produced by any script here. In those two files the text and the lines are
+vector, while the shaded blocks are embedded raster layers, so the shading stays soft at high zoom
+and the labels do not. `make_schematics.py` holds earlier matplotlib sketches of the same layouts and
+is kept only for provenance.
 
 Raw files (`*_raw.csv`) hold one row per trial; `*_summary*.csv` hold the mean and the 95 % confidence
 interval per configuration, which is what the plotting functions read.
@@ -128,8 +129,8 @@ interval per configuration, which is what the plotting functions read.
 | Table 4, `K(n,S)` on the grid | `results/k_table.json` | `k_table.py`, then `check_numbers.py` |
 | Table 5, level profile | `results/k_table.json` | `k_table.py`, then `check_numbers.py` |
 | §4.1, the three measured throughputs | `results/calibration.json` | `microbench.py` |
-| §3.9.2, fingerprint cost per byte | `results/sha256_benchmark.json` | `microbench.py` |
-| §4.10, success rate after departures | `results/byzantine_churn_summary.csv` | `run_revision_experiments.py` |
+| §4.1, fingerprint cost per byte | `results/sha256_benchmark.json` | `microbench.py` |
+| §4.7, success rate after departures | `results/byzantine_churn_summary.csv` | `run_revision_experiments.py` |
 
 `check_numbers.py` prints Tables 4–5 and the repair paragraph next to the prediction of Eq. (18), so
 the text and the tables can be compared without opening a spreadsheet.
@@ -147,10 +148,10 @@ All randomness is seeded, including the per-node link heterogeneity (a bounded l
 0.55–1.35 of the nominal rate with 1–8 ms RTT). Two consequences:
 
 - **Bit-exact:** the analytic model and the simulator. `k_table.json` and the byte counts of every
-  sweep reproduce identically on any machine, and so do Figs. 5–8 and 11–14 once the calibration is
+  sweep reproduce identically on any machine, and so do the data figures once the calibration is
   the same.
 - **Not bit-exact:** the two wall-clock measurements — the microbenchmark and the end-to-end repair
-  runs behind Figs. 9–10 — and, through the calibration, the latencies of the simulator (its byte
+  runs behind Figs. 7–8 — and, through the calibration, the latencies of the simulator (its byte
   counts are unaffected). These differ by a few per cent between runs and between machines, which is
   why the paper quotes confidence intervals.
 

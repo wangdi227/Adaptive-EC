@@ -3,7 +3,7 @@
     "10_5": {
       "n": 10,
       "S_mib": 5,
-      "kappa": 18.246,
+      "kappa": 51.636,
       "k_sec": 4,
       "k": 4,
       "regime": "security-bound"
@@ -11,7 +11,7 @@
     "10_10": {
       "n": 10,
       "S_mib": 10,
-      "kappa": 25.804,
+      "kappa": 73.024,
       "k_sec": 4,
       "k": 4,
       "regime": "security-bound"
@@ -19,7 +19,7 @@
     "10_20": {
       "n": 10,
       "S_mib": 20,
-      "kappa": 36.492,
+      "kappa": 103.271,
       "k_sec": 4,
       "k": 4,
       "regime": "security-bound"
@@ -27,7 +27,7 @@
     "10_50": {
       "n": 10,
       "S_mib": 50,
-      "kappa": 57.699,
+      "kappa": 163.286,
       "k_sec": 4,
       "k": 4,
       "regime": "security-bound"
@@ -35,7 +35,7 @@
     "10_100": {
       "n": 10,
       "S_mib": 100,
-      "kappa": 81.598,
+      "kappa": 230.922,
       "k_sec": 4,
       "k": 4,
       "regime": "security-bound"
@@ -43,7 +43,7 @@
     "10_200": {
       "n": 10,
       "S_mib": 200,
-      "kappa": 115.397,
+      "kappa": 326.573,
       "k_sec": 4,
       "k": 4,
       "regime": "security-bound"
@@ -51,7 +51,7 @@
     "20_5": {
       "n": 20,
       "S_mib": 5,
-      "kappa": 25.812,
+      "kappa": 73.027,
       "k_sec": 8,
       "k": 8,
       "regime": "security-bound"
@@ -59,7 +59,7 @@
     "20_10": {
       "n": 20,
       "S_mib": 10,
-      "kappa": 36.503,
+      "kappa": 103.275,
       "k_sec": 8,
       "k": 8,
       "regime": "security-bound"
@@ -67,7 +67,7 @@
     "20_20": {
       "n": 20,
       "S_mib": 20,
-      "kappa": 51.624,
+      "kappa": 146.054,
       "k_sec": 8,
       "k": 8,
       "regime": "security-bound"
@@ -75,7 +75,7 @@
     "20_50": {
       "n": 20,
       "S_mib": 50,
-      "kappa": 81.624,
+      "kappa": 230.931,
       "k_sec": 8,
       "k": 8,
       "regime": "security-bound"
@@ -83,7 +83,7 @@
     "20_100": {
       "n": 20,
       "S_mib": 100,
-      "kappa": 115.434,
+      "kappa": 326.586,
       "k_sec": 8,
       "k": 8,
       "regime": "security-bound"
@@ -91,7 +91,7 @@
     "20_200": {
       "n": 20,
       "S_mib": 200,
-      "kappa": 163.248,
+      "kappa": 461.862,
       "k_sec": 8,
       "k": 8,
       "regime": "security-bound"
@@ -99,7 +99,7 @@
     "30_5": {
       "n": 30,
       "S_mib": 5,
-      "kappa": 31.616,
+      "kappa": 89.44,
       "k_sec": 12,
       "k": 12,
       "regime": "security-bound"
@@ -107,7 +107,7 @@
     "30_10": {
       "n": 30,
       "S_mib": 10,
-      "kappa": 44.712,
+      "kappa": 126.488,
       "k_sec": 12,
       "k": 12,
       "regime": "security-bound"
@@ -115,7 +115,7 @@
     "30_20": {
       "n": 30,
       "S_mib": 20,
-      "kappa": 63.232,
+      "kappa": 178.881,
       "k_sec": 12,
       "k": 12,
       "regime": "security-bound"
@@ -123,7 +123,7 @@
     "30_50": {
       "n": 30,
       "S_mib": 50,
-      "kappa": 99.979,
+      "kappa": 282.835,
       "k_sec": 12,
       "k": 12,
       "regime": "security-bound"
@@ -131,7 +131,7 @@
     "30_100": {
       "n": 30,
       "S_mib": 100,
-      "kappa": 141.392,
+      "kappa": 399.99,
       "k_sec": 12,
       "k": 12,
       "regime": "security-bound"
@@ -139,7 +139,7 @@
     "30_200": {
       "n": 30,
       "S_mib": 200,
-      "kappa": 199.958,
+      "kappa": 565.671,
       "k_sec": 12,
       "k": 12,
       "regime": "security-bound"
@@ -147,7 +147,7 @@
     "40_5": {
       "n": 40,
       "S_mib": 5,
-      "kappa": 36.509,
+      "kappa": 103.278,
       "k_sec": 14,
       "k": 14,
       "regime": "security-bound"
@@ -155,7 +155,7 @@
     "40_10": {
       "n": 40,
       "S_mib": 10,
-      "kappa": 51.632,
+      "kappa": 146.056,
       "k_sec": 14,
       "k": 14,
       "regime": "security-bound"
@@ -163,7 +163,7 @@
     "40_20": {
       "n": 40,
       "S_mib": 20,
-      "kappa": 73.018,
+      "kappa": 206.555,
       "k_sec": 14,
       "k": 14,
       "regime": "security-bound"
@@ -171,7 +171,7 @@
     "40_50": {
       "n": 40,
       "S_mib": 50,
-      "kappa": 115.452,
+      "kappa": 326.592,
       "k_sec": 14,
       "k": 14,
       "regime": "security-bound"
@@ -179,7 +179,7 @@
     "40_100": {
       "n": 40,
       "S_mib": 100,
-      "kappa": 163.274,
+      "kappa": 461.871,
       "k_sec": 14,
       "k": 14,
       "regime": "security-bound"
@@ -187,7 +187,7 @@
     "40_200": {
       "n": 40,
       "S_mib": 200,
-      "kappa": 230.904,
+      "kappa": 653.184,
       "k_sec": 14,
       "k": 14,
       "regime": "security-bound"
@@ -195,7 +195,7 @@
     "50_5": {
       "n": 50,
       "S_mib": 5,
-      "kappa": 40.82,
+      "kappa": 115.468,
       "k_sec": 18,
       "k": 18,
       "regime": "security-bound"
@@ -203,7 +203,7 @@
     "50_10": {
       "n": 50,
       "S_mib": 10,
-      "kappa": 57.728,
+      "kappa": 163.297,
       "k_sec": 18,
       "k": 18,
       "regime": "security-bound"
@@ -211,7 +211,7 @@
     "50_20": {
       "n": 50,
       "S_mib": 20,
-      "kappa": 81.639,
+      "kappa": 230.936,
       "k_sec": 18,
       "k": 18,
       "regime": "security-bound"
@@ -219,7 +219,7 @@
     "50_50": {
       "n": 50,
       "S_mib": 50,
-      "kappa": 129.083,
+      "kappa": 365.143,
       "k_sec": 18,
       "k": 18,
       "regime": "security-bound"
@@ -227,7 +227,7 @@
     "50_100": {
       "n": 50,
       "S_mib": 100,
-      "kappa": 182.551,
+      "kappa": 516.39,
       "k_sec": 18,
       "k": 18,
       "regime": "security-bound"
@@ -235,7 +235,7 @@
     "50_200": {
       "n": 50,
       "S_mib": 200,
-      "kappa": 258.166,
+      "kappa": 730.285,
       "k_sec": 18,
       "k": 18,
       "regime": "security-bound"
@@ -243,7 +243,7 @@
     "60_5": {
       "n": 60,
       "S_mib": 5,
-      "kappa": 44.717,
+      "kappa": 126.489,
       "k_sec": 22,
       "k": 22,
       "regime": "security-bound"
@@ -251,7 +251,7 @@
     "60_10": {
       "n": 60,
       "S_mib": 10,
-      "kappa": 63.239,
+      "kappa": 178.883,
       "k_sec": 22,
       "k": 22,
       "regime": "security-bound"
@@ -259,7 +259,7 @@
     "60_20": {
       "n": 60,
       "S_mib": 20,
-      "kappa": 89.433,
+      "kappa": 252.979,
       "k_sec": 22,
       "k": 22,
       "regime": "security-bound"
@@ -267,7 +267,7 @@
     "60_50": {
       "n": 60,
       "S_mib": 50,
-      "kappa": 141.407,
+      "kappa": 399.995,
       "k_sec": 22,
       "k": 22,
       "regime": "security-bound"
@@ -275,7 +275,7 @@
     "60_100": {
       "n": 60,
       "S_mib": 100,
-      "kappa": 199.979,
+      "kappa": 565.678,
       "k_sec": 22,
       "k": 22,
       "regime": "security-bound"
@@ -283,7 +283,7 @@
     "60_200": {
       "n": 60,
       "S_mib": 200,
-      "kappa": 282.813,
+      "kappa": 799.99,
       "k_sec": 22,
       "k": 22,
       "regime": "security-bound"
@@ -291,7 +291,7 @@
     "70_5": {
       "n": 70,
       "S_mib": 5,
-      "kappa": 48.3,
+      "kappa": 136.624,
       "k_sec": 24,
       "k": 24,
       "regime": "security-bound"
@@ -299,7 +299,7 @@
     "70_10": {
       "n": 70,
       "S_mib": 10,
-      "kappa": 68.307,
+      "kappa": 193.216,
       "k_sec": 24,
       "k": 24,
       "regime": "security-bound"
@@ -307,7 +307,7 @@
     "70_20": {
       "n": 70,
       "S_mib": 20,
-      "kappa": 96.6,
+      "kappa": 273.249,
       "k_sec": 24,
       "k": 24,
       "regime": "security-bound"
@@ -315,7 +315,7 @@
     "70_50": {
       "n": 70,
       "S_mib": 50,
-      "kappa": 152.739,
+      "kappa": 432.045,
       "k_sec": 24,
       "k": 24,
       "regime": "security-bound"
@@ -323,7 +323,7 @@
     "70_100": {
       "n": 70,
       "S_mib": 100,
-      "kappa": 216.005,
+      "kappa": 611.003,
       "k_sec": 24,
       "k": 24,
       "regime": "security-bound"
@@ -331,7 +331,7 @@
     "70_200": {
       "n": 70,
       "S_mib": 200,
-      "kappa": 305.478,
+      "kappa": 864.089,
       "k_sec": 24,
       "k": 24,
       "regime": "security-bound"
@@ -339,7 +339,7 @@
     "80_5": {
       "n": 80,
       "S_mib": 5,
-      "kappa": 51.636,
+      "kappa": 146.058,
       "k_sec": 28,
       "k": 28,
       "regime": "security-bound"
@@ -347,7 +347,7 @@
     "80_10": {
       "n": 80,
       "S_mib": 10,
-      "kappa": 73.024,
+      "kappa": 206.557,
       "k_sec": 28,
       "k": 28,
       "regime": "security-bound"
@@ -355,7 +355,7 @@
     "80_20": {
       "n": 80,
       "S_mib": 20,
-      "kappa": 103.271,
+      "kappa": 292.116,
       "k_sec": 28,
       "k": 28,
       "regime": "security-bound"
@@ -363,7 +363,7 @@
     "80_50": {
       "n": 80,
       "S_mib": 50,
-      "kappa": 163.286,
+      "kappa": 461.876,
       "k_sec": 28,
       "k": 28,
       "regime": "security-bound"
@@ -371,7 +371,7 @@
     "80_100": {
       "n": 80,
       "S_mib": 100,
-      "kappa": 230.922,
+      "kappa": 653.191,
       "k_sec": 28,
       "k": 28,
       "regime": "security-bound"
@@ -379,7 +379,7 @@
     "80_200": {
       "n": 80,
       "S_mib": 200,
-      "kappa": 326.573,
+      "kappa": 923.751,
       "k_sec": 28,
       "k": 28,
       "regime": "security-bound"
@@ -387,7 +387,7 @@
     "90_5": {
       "n": 90,
       "S_mib": 5,
-      "kappa": 54.768,
+      "kappa": 154.918,
       "k_sec": 32,
       "k": 32,
       "regime": "security-bound"
@@ -395,7 +395,7 @@
     "90_10": {
       "n": 90,
       "S_mib": 10,
-      "kappa": 77.454,
+      "kappa": 219.087,
       "k_sec": 32,
       "k": 32,
       "regime": "security-bound"
@@ -403,7 +403,7 @@
     "90_20": {
       "n": 90,
       "S_mib": 20,
-      "kappa": 109.537,
+      "kappa": 309.836,
       "k_sec": 32,
       "k": 32,
       "regime": "security-bound"
@@ -411,7 +411,7 @@
     "90_50": {
       "n": 90,
       "S_mib": 50,
-      "kappa": 173.193,
+      "kappa": 489.894,
       "k_sec": 32,
       "k": 32,
       "regime": "security-bound"
@@ -419,7 +419,7 @@
     "90_100": {
       "n": 90,
       "S_mib": 100,
-      "kappa": 244.932,
+      "kappa": 692.814,
       "k_sec": 32,
       "k": 32,
       "regime": "security-bound"
@@ -427,7 +427,7 @@
     "90_200": {
       "n": 90,
       "S_mib": 200,
-      "kappa": 346.386,
+      "kappa": 979.787,
       "k_sec": 32,
       "k": 32,
       "regime": "security-bound"
@@ -435,7 +435,7 @@
     "100_5": {
       "n": 100,
       "S_mib": 5,
-      "kappa": 57.731,
+      "kappa": 163.298,
       "k_sec": 34,
       "k": 34,
       "regime": "security-bound"
@@ -443,7 +443,7 @@
     "100_10": {
       "n": 100,
       "S_mib": 10,
-      "kappa": 81.645,
+      "kappa": 230.938,
       "k_sec": 34,
       "k": 34,
       "regime": "security-bound"
@@ -451,7 +451,7 @@
     "100_20": {
       "n": 100,
       "S_mib": 20,
-      "kappa": 115.463,
+      "kappa": 326.596,
       "k_sec": 34,
       "k": 34,
       "regime": "security-bound"
@@ -459,7 +459,7 @@
     "100_50": {
       "n": 100,
       "S_mib": 50,
-      "kappa": 182.563,
+      "kappa": 516.394,
       "k_sec": 34,
       "k": 34,
       "regime": "security-bound"
@@ -467,7 +467,7 @@
     "100_100": {
       "n": 100,
       "S_mib": 100,
-      "kappa": 258.183,
+      "kappa": 730.291,
       "k_sec": 34,
       "k": 34,
       "regime": "security-bound"
@@ -475,7 +475,7 @@
     "100_200": {
       "n": 100,
       "S_mib": 200,
-      "kappa": 365.125,
+      "kappa": 1032.787,
       "k_sec": 34,
       "k": 34,
       "regime": "security-bound"
@@ -488,7 +488,7 @@
       "source_mib": 100.0,
       "k": 18,
       "k_sec": 18,
-      "kappa": 182.55,
+      "kappa": 516.39,
       "shard_kib": 5688.89,
       "layer_stored_mib": 277.78,
       "amplification": 2.78
@@ -499,7 +499,7 @@
       "source_mib": 5.556,
       "k": 17,
       "k_sec": 17,
-      "kappa": 42.6,
+      "kappa": 120.49,
       "shard_kib": 334.64,
       "layer_stored_mib": 16.01,
       "amplification": 2.88
@@ -508,34 +508,34 @@
       "level": 2,
       "n": 48,
       "source_mib": 0.327,
-      "k": 10,
+      "k": 18,
       "k_sec": 18,
-      "kappa": 10.22,
-      "shard_kib": 33.46,
-      "layer_stored_mib": 1.57,
-      "amplification": 4.8
+      "kappa": 28.92,
+      "shard_kib": 18.59,
+      "layer_stored_mib": 0.87,
+      "amplification": 2.67
     },
     {
       "level": 3,
       "n": 47,
-      "source_mib": 0.033,
-      "k": 3,
+      "source_mib": 0.018,
+      "k": 7,
       "k_sec": 17,
-      "kappa": 3.2,
-      "shard_kib": 11.16,
-      "layer_stored_mib": 0.51,
-      "amplification": 15.67
+      "kappa": 6.75,
+      "shard_kib": 2.66,
+      "layer_stored_mib": 0.12,
+      "amplification": 6.71
     },
     {
       "level": 4,
       "n": 46,
-      "source_mib": 0.011,
-      "k": 2,
+      "source_mib": 0.003,
+      "k": 3,
       "k_sec": 16,
-      "kappa": 1.83,
-      "shard_kib": 5.58,
-      "layer_stored_mib": 0.25,
-      "amplification": 23.0
+      "kappa": 2.52,
+      "shard_kib": 0.89,
+      "layer_stored_mib": 0.04,
+      "amplification": 15.33
     }
   ]
 }
