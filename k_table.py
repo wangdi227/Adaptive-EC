@@ -6,10 +6,16 @@ import json
 import math
 from pathlib import Path
 
-from model import MIB, adaptive_k, crossover_mib, k_opt_real, k_security_bound
+from model import MIB, adaptive_k, k_opt_real, k_security_bound
 
 NODES = (10, 20, 30, 40, 50, 60, 70, 80, 90, 100)
 SIZES_MIB = (5, 10, 20, 50, 100, 200)
+
+
+def crossover_mib(n: int) -> float:
+    c = 0.5 * 1.5 * 0.1
+    denom = 0.5 * n - 0.5 * 1.5 / (1e9 / 8) * MIB
+    return c * k_security_bound(n) ** 2 / denom
 
 
 def main() -> None:

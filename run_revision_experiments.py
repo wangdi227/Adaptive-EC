@@ -39,7 +39,6 @@ from model import (
     adaptive_k,
     bft_fault_bound,
     bft_store_k,
-    crossover_mib,
     dynamic_ec_k,
     k_opt_real,
     k_security_bound,
@@ -80,6 +79,35 @@ def load_calibration() -> Calibration:
         decode_mib_s=float(payload["decode_mib_s_median"]),
         fingerprint_mib_s=float(payload["fingerprint_mib_s_median"]),
     )
+
+
+def crossover_mib(
+    node_count: int,
+    *,
+    pipeline_width: float,
+    rtt_s: float,
+    bandwidth_b_s: float,
+) -> float:
+    """Block size S* (MiB) at which kappa(n, S) meets k_sec(n)."""
+    target = float(k_security_bound(node_count))
+    kwargs = dict(
+        pipeline_width=pipeline_width,
+        rtt_s=rtt_s,
+        bandwidth_b_s=bandwidth_b_s,
+    )
+    # kappa grows with S: below S* the integer optimum binds, above it k = k_sec.
+    if k_opt_real(node_count, 1e-6 * MIB, **kwargs) >= target:
+        return 0.0
+    if k_opt_real(node_count, 1e7 * MIB, **kwargs) < target:
+        return math.inf
+    lo, hi = 1e-6, 1e7
+    for _ in range(200):
+        mid = math.sqrt(lo * hi)
+        if k_opt_real(node_count, mid * MIB, **kwargs) < target:
+            lo = mid
+        else:
+            hi = mid
+    return math.sqrt(lo * hi)
 
 
 def sensitivity() -> list[dict[str, object]]:
@@ -253,7 +281,7 @@ def churn_scaling(calibration: Calibration, seeds: int = 10) -> list[dict[str, o
                             full_s += result.latency_s
                         for node in joined:
                             links[node] = links[min(tree.active_nodes)]
-                            full.join_node(node)
+                            full.active_nodes.add(node)
                         rows.append(
                             {
                                 "sweep": sweep,

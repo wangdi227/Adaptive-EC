@@ -145,63 +145,56 @@ def fig3() -> None:
 
 # ----------------------------------------------------------------- Figure 1
 def fig1() -> None:
-    W, H = 3.30, 2.42
-    with plt.rc_context({"font.family": "sans-serif",
-                         "font.sans-serif": ["DejaVu Sans"],
-                         "mathtext.fontset": "dejavusans"}):
-        fig = plt.figure(figsize=(W, H))
-        ax = fig.add_axes([0, 0, 1, 1])
-        ax.set_xlim(0, W)
-        ax.set_ylim(0, H)
-        ax.axis("off")
-        dark = "#1F3864"
-        NAVY, TEAL, ORANGE = "#2E4374", "#12897F", "#E8730F"
+    W, H = 2.96, 2.02
+    fig = plt.figure(figsize=(W, H))
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, W)
+    ax.set_ylim(0, H)
+    ax.axis("off")
 
-        def comp(x, y, w, h, fc, head, lines):
-            ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.004,rounding_size=0.03",
-                                        facecolor=fc, edgecolor="white", linewidth=0.9, zorder=2))
-            ax.text(x + w / 2, y + h - 0.14, head, ha="center", va="center", color="white",
-                    fontsize=7.6, fontweight="bold", zorder=3)
-            ax.text(x + w / 2, y + h - 0.28, "\n".join(lines), ha="center", va="top",
-                    color="white", fontsize=6.8, zorder=3, linespacing=1.35)
+    ax.add_patch(FancyBboxPatch((0.02, 0.96), 2.92, 1.04, boxstyle="round,pad=0.01,rounding_size=0.09",
+                                facecolor="white", edgecolor=DARK, linewidth=0.6))
+    ax.text(1.48, 1.89, "Node", ha="center", va="center", fontsize=6.0, color=DARK)
 
-        # ---------------- node
-        ax.add_patch(FancyBboxPatch((0.02, 1.02), 3.26, 1.38,
-                                    boxstyle="round,pad=0.004,rounding_size=0.05",
-                                    facecolor="white", edgecolor="#808080", linewidth=0.8))
-        ax.text(0.10, 2.30, "node", ha="left", va="center", fontsize=7.6, fontweight="bold",
-                color=dark)
+    box(ax, 0.12, 1.42, 0.62, 0.34, TEAL, "node status\ntable", fs=4.8)
+    box(ax, 0.92, 1.55, 0.66, 0.24, BROWN, "consensus", fs=4.8)
+    box(ax, 1.78, 1.55, 0.74, 0.24, BROWN, "homogeneity test", fs=4.2)
 
-        comp(0.10, 1.68, 1.52, 0.54, NAVY, "consensus", ["certified header,", "epoch $e$"])
-        comp(1.68, 1.68, 1.52, 0.54, NAVY, "descriptor", ["per group:", "$N_g$, $k_g$, $n_g$"])
-        comp(0.10, 1.08, 1.52, 0.54, TEAL, "RS engine", ["encode / decode,", "$G(n_g,k_g)$"])
-        comp(1.68, 1.08, 1.52, 0.54, ORANGE, "verification", ["fingerprint first,", "block hash after"])
+    ax.add_patch(FancyBboxPatch((0.90, 0.97), 1.74, 0.50, boxstyle="round,pad=0.01,rounding_size=0.06",
+                                facecolor=BROWN, edgecolor="none"))
+    ax.text(1.77, 1.38, "RS engine", ha="center", va="center", fontsize=4.8, color="white")
+    box(ax, 0.98, 1.03, 0.74, 0.25, LIGHT, "encoder", tc=NAVY, fs=4.4, rounding=0.05)
+    box(ax, 1.82, 1.03, 0.74, 0.25, LIGHT, "decoder", tc=NAVY, fs=4.4, rounding=0.05)
 
-        # ---------------- between the two panels
-        arrow(ax, (1.02, 1.00), (1.02, 0.82), lw=1.2, ms=7.0, colour="#3C5A99")
-        ax.text(0.96, 0.91, "write", ha="right", va="center", fontsize=6.6, color="#3C5A99")
-        arrow(ax, (2.26, 0.82), (2.26, 1.00), lw=1.2, ms=7.0, colour="#5FA83B")
-        ax.text(2.32, 0.91, "read", ha="left", va="center", fontsize=6.6, color="#4E8A31")
+    box(ax, 0.12, 0.98, 0.62, 0.34, TEAL, "Galois\nfield", fs=4.8)
 
-        # ---------------- ledger
-        ax.add_patch(Rectangle((0.02, 0.02), 3.26, 0.76, facecolor="none", edgecolor="#808080",
-                               linewidth=0.8, linestyle=(0, (3, 2))))
-        ax.text(0.10, 0.66, "ledger", ha="left", va="center", fontsize=7.6, fontweight="bold",
-                color=dark)
-        for i, lab in enumerate(("h", "h{+}1", "h{+}2")):
-            x = 0.14 + i * 0.76
-            cell(ax, x, 0.32, 0.70, 0.26, NAVY, ec="white", lw=0.9,
-                 text=rf"block ${lab}$", fs=6.8, weight="bold")
-            if i < 2:
-                arrow(ax, (x + 0.71, 0.45), (x + 0.75, 0.45), lw=1.0, ms=5.4, colour="#3C5A99")
-            for c in range(4):
-                cell(ax, x + 0.03 + c * 0.17, 0.09, 0.13, 0.17, TEAL, ec="white", lw=0.7)
-        ax.text(2.46, 0.42, "header +\none shard\nper node", ha="left", va="center", fontsize=6.2,
-                color="#404040", linespacing=1.35)
+    arrow(ax, (0.90, 1.59), (0.76, 1.59), style="<|-|>", lw=0.5, ms=3)
+    arrow(ax, (1.25, 1.54), (1.25, 1.49), lw=0.5, ms=3)
+    arrow(ax, (1.88, 1.54), (1.88, 1.49), lw=0.5, ms=3)
+    arrow(ax, (0.74, 1.15), (0.88, 1.15), lw=0.5, ms=3)
 
-        fig.savefig(OUT / "Fig1.pdf")
-        fig.savefig(OUT / "Fig1.png", dpi=600)
-        plt.close(fig)
+    ax.add_patch(Rectangle((0.02, 0.04), 2.92, 0.78, facecolor="none", edgecolor=DARK,
+                           linewidth=0.6, linestyle=(0, (3, 2))))
+    ax.text(0.05, 0.885, "Ledger", ha="left", va="center", fontsize=5.2, color=DARK)
+    arrow(ax, (1.77, 0.945), (1.77, 0.835), style="<|-|>", lw=0.6, ms=3.6)
+
+    bw = 0.84
+    for i, lab in enumerate((r"$h$", r"$h{+}1$", r"$h{+}2$")):
+        x = 0.09 + i * 0.955
+        ax.add_patch(Rectangle((x, 0.08), bw, 0.72, facecolor="none", edgecolor="#BFBFBF",
+                               linewidth=0.5, linestyle=(0, (2, 2))))
+        ax.text(x + bw / 2, 0.71, rf"block {lab}".replace("$", "$"), ha="center", va="center",
+                fontsize=4.6, color=DARK)
+        cell(ax, x + 0.04, 0.53, bw - 0.08, 0.13, NAVY, text="block header", fs=4.2, weight="bold")
+        cell(ax, x + 0.04, 0.35, bw - 0.08, 0.13, YELLOW, text="shard 1", tc="#3B1A00", fs=4.4)
+        ax.text(x + bw / 2, 0.29, r"$\vdots$", ha="center", va="center", fontsize=4.4, color=GREY)
+        cell(ax, x + 0.04, 0.13, bw - 0.08, 0.13, YELLOW, text=r"shard $n_0$", tc="#3B1A00", fs=4.4)
+
+    ax.text(1.905, 0.44, r"$\cdots$", ha="center", va="center", fontsize=6, color=GREY)
+
+    fig.savefig(OUT / "Fig1.pdf")
+    fig.savefig(OUT / "Fig1.png", dpi=500)
+    plt.close(fig)
 
 
 if __name__ == "__main__":

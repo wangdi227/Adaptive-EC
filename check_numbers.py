@@ -1,5 +1,5 @@
 """Print the numbers of Tables 4-5 and of the repair paragraph, and compare the
-measured byte counts with Eq. (19) of the manuscript."""
+measured byte counts with Eq. (18) of the manuscript."""
 
 from __future__ import annotations
 
@@ -43,11 +43,11 @@ def main() -> None:
             print(f"  {mode:8s} {method:34s} {row['mean'] / MIB:7.2f} MiB  "
                   f"{t['mean'] / 1000:6.2f} s")
 
-    # Eq. (19) with the paper's parameters
+    # Eq. (18) with the paper's parameters
     s_b, k0, k1, n1, n0 = 8, 4, 3, 7, 8
     s0 = s_b / k0            # shard size of the root group
     m1 = n1 / k1             # amplification of the repair level
-    print("\nEq. (19):  leave = (1+m1)s0 = {:.2f} MiB;  "
+    print("\nEq. (18):  leave = (1+m1)s0 = {:.2f} MiB;  "
           "fail = (4+m1)s0 = {:.2f} MiB;  full re-encode = {:.2f} MiB".format(
               (1 + m1) * s0, (k0 + m1) * s0, s_b * n1 / k1 + s_b))
 

@@ -22,16 +22,14 @@ STEPS = [
     ("repair cost against the k-dynamic bound", "run_endpoint_kdynamic.py 1,4,8 2"),
     ("table of k and the level profile", "k_table.py"),
     ("sensitivity, storage trade-off, Byzantine churn", "run_revision_experiments.py"),
-    ("core data figures", "make_figures.py"),
-    ("Fig. 4, shard-count selection", "_fig6.py"),
-    ("churn and storage-tradeoff figures", "make_revision_figures.py"),
+    ("Figs. 5-11", "make_figures.py"),
+    ("Figs. 12-14", "make_revision_figures.py"),
     ("the numbers of Tables 4-5", "check_numbers.py"),
 ]
 
 QUICK = [
-    ("core data figures", "make_figures.py"),
-    ("Fig. 4, shard-count selection", "_fig6.py"),
-    ("churn and storage-tradeoff figures", "make_revision_figures.py"),
+    ("Figs. 5-11", "make_figures.py"),
+    ("Figs. 12-14", "make_revision_figures.py"),
     ("the numbers of Tables 4-5", "check_numbers.py"),
 ]
 

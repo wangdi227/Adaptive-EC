@@ -30,25 +30,7 @@ K_COST_A = 0.5              # C_A: storage weight (cost units per MiB)
 K_COST_B = 0.5              # C_B: network weight (cost units per second)
 K_RTT_S = 0.1               # planning round-trip time
 K_BANDWIDTH_B_S = 1e9 / 8   # V: 1 Gbps
-K_PIPELINE_W = 8.0          # w: in-flight collection limit of the deployment
-
-
-def bandwidth_limited_width(
-    source_bytes: int,
-    k: int,
-    rtt_s: float,
-    bandwidth_b_s: float,
-) -> float:
-    """Largest number of shard requests the path can keep in flight.
-
-    One shard is ``source_bytes / k``; a path holds ``V * RTT`` bytes in flight,
-    so ``V * RTT / (S / k)`` requests saturate it.  Beyond that width the
-    collection is bounded by the transfer itself, not by the round trip.
-    """
-    if k <= 1:
-        return 1.0
-    shard = max(1.0, source_bytes / k)
-    return max(1.0, min(float(k - 1), math.ceil(bandwidth_b_s * rtt_s / shard)))
+K_PIPELINE_W = 1.0          # w: requests in flight per collection round
 
 
 def k_security_bound(node_count: int) -> int:
@@ -60,22 +42,17 @@ def _k_cost(
     node_count: int,
     source_bytes: int,
     k: int,
-    pipeline_width: float | None,
+    pipeline_width: float,
     rtt_s: float,
     bandwidth_b_s: float,
 ) -> float:
     """Expected cost of encoding at k: storage plus collection.
 
     The collection term charges one round trip per group of `pipeline_width`
-    requests; ``None`` selects the bandwidth-limited width of Eq. (6).
+    requests; w = 1 is the serial collection assumed for every k in the paper.
     """
     storage = K_COST_A * node_count * (source_bytes / MIB) / k
-    width = (
-        bandwidth_limited_width(source_bytes, k, rtt_s, bandwidth_b_s)
-        if pipeline_width is None
-        else pipeline_width
-    )
-    rounds = 1.5 * (k - 1) / width
+    rounds = 1.5 * (k - 1) / pipeline_width
     network = K_COST_B * rounds * (rtt_s + source_bytes / (bandwidth_b_s * k))
     return storage + network
 
@@ -84,7 +61,7 @@ def adaptive_k(
     node_count: int,
     source_bytes: int,
     *,
-    pipeline_width: float | None = K_PIPELINE_W,
+    pipeline_width: float = K_PIPELINE_W,
     rtt_s: float = K_RTT_S,
     bandwidth_b_s: float = K_BANDWIDTH_B_S,
 ) -> int:
@@ -106,58 +83,17 @@ def k_opt_real(
     node_count: int,
     source_bytes: int,
     *,
-    pipeline_width: float | None = K_PIPELINE_W,
-    rtt_s: float = K_RTT_S,
-    bandwidth_b_s: float = K_BANDWIDTH_B_S,
-) -> float:
-    """Real minimiser kappa = sqrt((a-d)/c) of the cost function.
-
-    With ``pipeline_width=None`` the width depends on k through the shard size,
-    so the fixed point is taken by iteration in place of the closed form.
-    """
-    width = 1.0 if pipeline_width is None else pipeline_width
-    kappa = math.inf
-    for _ in range(16):
-        a = K_COST_A * node_count * (source_bytes / MIB)
-        c = K_COST_B * 1.5 * rtt_s / width
-        d = K_COST_B * 1.5 * source_bytes / (bandwidth_b_s * width)
-        if a <= d:
-            return math.inf
-        kappa = math.sqrt((a - d) / c)
-        if pipeline_width is not None:
-            return kappa
-        new = bandwidth_limited_width(
-            source_bytes, max(2, int(round(kappa))), rtt_s, bandwidth_b_s
-        )
-        if abs(new - width) < 1e-9:
-            break
-        width = new
-    return kappa
-
-
-def crossover_mib(
-    node_count: int,
-    *,
     pipeline_width: float = K_PIPELINE_W,
     rtt_s: float = K_RTT_S,
     bandwidth_b_s: float = K_BANDWIDTH_B_S,
 ) -> float:
-    """Object size at which the continuous cost optimum reaches k_sec.
-
-    This is the single implementation of S* used by the sensitivity sweep and
-    by k_table.py.  Source sizes are reported in MiB; bandwidth remains in
-    bytes/s, so the transfer term carries an explicit MiB conversion.
-    """
-    k_sec = k_security_bound(node_count)
-    denominator = K_COST_A * node_count - (
-        K_COST_B * 1.5 * MIB / (bandwidth_b_s * pipeline_width)
-    )
-    if denominator <= 0:
+    """Closed-form real minimiser kappa = sqrt((a-d)/c) of the cost function."""
+    a = K_COST_A * node_count * (source_bytes / MIB)
+    c = K_COST_B * 1.5 * rtt_s / pipeline_width
+    d = K_COST_B * 1.5 * source_bytes / (bandwidth_b_s * pipeline_width)
+    if a <= d:
         return math.inf
-    return (
-        K_COST_B * 1.5 * rtt_s * k_sec * k_sec
-        / (pipeline_width * denominator)
-    )
+    return math.sqrt((a - d) / c)
 
 
 def bft_store_k(node_count: int) -> int:
@@ -739,11 +675,6 @@ class FullReencodeStorage:
             latency_s=read_s + decode_s + encode_s + fingerprint_s + write_s,
             encoded_bytes=write_bytes,
         )
-
-    def join_node(self, node_id: int) -> None:
-        """Restore membership and the coding parameter after a replacement join."""
-        self.active_nodes.add(node_id)
-        self.k = min(len(self.active_nodes), self.k_policy(len(self.active_nodes)))
 
     def retrieve_ledger(self) -> RecoveryCost:
         if not self.active_nodes:

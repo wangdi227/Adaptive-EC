@@ -1,9 +1,9 @@
 seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_mib,storage_bytes,repair_latency_ms,read_latency_ms,repair_success,read_success,comparison_basis
 0,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1464.9477265745102,True,True,calibrated permanent-membership contraction
-0,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7289.059976244198,1500.5644293325986,True,True,calibrated permanent-membership contraction
-0,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12954.363099542337,1561.7186383647138,True,True,calibrated permanent-membership contraction
-0,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12923.276195879958,1680.6368675422316,True,True,calibrated permanent-membership contraction
-0,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7315.582069658881,1744.4125168114088,True,True,calibrated permanent-membership contraction
+0,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7313.024952515407,1500.5644293325986,True,True,calibrated permanent-membership contraction
+0,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12964.065337340866,1561.7186383647138,True,True,calibrated permanent-membership contraction
+0,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12939.58208376888,1680.6368675422316,True,True,calibrated permanent-membership contraction
+0,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7318.106450734327,1744.4125168114088,True,True,calibrated permanent-membership contraction
 0,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12515.215785332333,1910.2291669588362,True,True,calibrated permanent-membership contraction
 0,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12430.966572467889,2158.954237061061,True,True,calibrated permanent-membership contraction
 0,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7978.5096358270575,2318.080992899648,True,True,calibrated permanent-membership contraction
@@ -54,10 +54,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 0,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63071.63422259021,31439.854045395998,True,True,optimistic three-replica replacement; PoRep omitted
 0,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94607.45133388533,47159.781068094,True,True,optimistic three-replica replacement; PoRep omitted
 1,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1455.6369002691924,True,True,calibrated permanent-membership contraction
-1,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7005.725140552755,1506.638994871246,True,True,calibrated permanent-membership contraction
-1,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12451.476788706968,1563.4622602335692,True,True,calibrated permanent-membership contraction
-1,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12424.524227554986,1677.7627722488662,True,True,calibrated permanent-membership contraction
-1,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7343.1273391288,1741.4171037448093,True,True,calibrated permanent-membership contraction
+1,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7028.646206603566,1506.638994871246,True,True,calibrated permanent-membership contraction
+1,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12460.756398705493,1563.4622602335692,True,True,calibrated permanent-membership contraction
+1,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12440.119833788409,1677.7627722488662,True,True,calibrated permanent-membership contraction
+1,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7345.658554509768,1741.4171037448093,True,True,calibrated permanent-membership contraction
 1,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12549.54554699021,1894.019444738321,True,True,calibrated permanent-membership contraction
 1,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12459.716564357357,2175.390174782028,True,True,calibrated permanent-membership contraction
 1,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8006.848033575516,2313.449361585516,True,True,calibrated permanent-membership contraction
@@ -108,10 +108,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 1,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63282.17636465809,31649.997721974272,True,True,optimistic three-replica replacement; PoRep omitted
 1,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94923.26454698713,47474.99658296141,True,True,optimistic three-replica replacement; PoRep omitted
 2,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1467.9300975703939,True,True,calibrated permanent-membership contraction
-2,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7031.688216861575,1500.3963172146055,True,True,calibrated permanent-membership contraction
-2,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12495.309210203832,1565.2432815916395,True,True,calibrated permanent-membership contraction
-2,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12810.354975926719,1680.2091604211057,True,True,calibrated permanent-membership contraction
-2,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7565.857387772764,1743.8928698018894,True,True,calibrated permanent-membership contraction
+2,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7054.7075162357605,1500.3963172146055,True,True,calibrated permanent-membership contraction
+2,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12504.628590033644,1565.2432815916395,True,True,calibrated permanent-membership contraction
+2,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12826.49968741521,1680.2091604211057,True,True,calibrated permanent-membership contraction
+2,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7568.477724643887,1743.8928698018894,True,True,calibrated permanent-membership contraction
 2,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12939.452172575115,1886.7422087102916,True,True,calibrated permanent-membership contraction
 2,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12831.399278592226,2149.7850712052664,True,True,calibrated permanent-membership contraction
 2,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8230.079406982117,2321.0314022668854,True,True,calibrated permanent-membership contraction
@@ -162,10 +162,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 2,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62967.57429687622,31501.09134828095,True,True,optimistic three-replica replacement; PoRep omitted
 2,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94451.36144531434,47251.637022421426,True,True,optimistic three-replica replacement; PoRep omitted
 3,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1461.1565530998382,True,True,calibrated permanent-membership contraction
-3,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7134.711768704348,1490.5562481271736,True,True,calibrated permanent-membership contraction
-3,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12674.624444398525,1567.4155597603644,True,True,calibrated permanent-membership contraction
-3,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12531.606615159355,1668.5229959999544,True,True,calibrated permanent-membership contraction
-3,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7339.013695384044,1730.02423830747,True,True,calibrated permanent-membership contraction
+3,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7158.10521920286,1490.5562481271736,True,True,calibrated permanent-membership contraction
+3,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12684.095299578856,1567.4155597603644,True,True,calibrated permanent-membership contraction
+3,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12547.375346713481,1668.5229959999544,True,True,calibrated permanent-membership contraction
+3,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7341.544892191552,1730.02423830747,True,True,calibrated permanent-membership contraction
 3,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12546.601673735608,1872.6839364696702,True,True,calibrated permanent-membership contraction
 3,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12459.17790248972,2112.4423910020305,True,True,calibrated permanent-membership contraction
 3,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7998.31292000175,2283.6985083485097,True,True,calibrated permanent-membership contraction
@@ -216,10 +216,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 3,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62829.66605603012,31305.25653467977,True,True,optimistic three-replica replacement; PoRep omitted
 3,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94244.49908404518,46957.88480201966,True,True,optimistic three-replica replacement; PoRep omitted
 4,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1463.981974224649,True,True,calibrated permanent-membership contraction
-4,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6926.795224394244,1501.332478370775,True,True,calibrated permanent-membership contraction
-4,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12341.154065719245,1579.4117169169924,True,True,calibrated permanent-membership contraction
-4,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12340.667986443916,1681.5154460997262,True,True,calibrated permanent-membership contraction
-4,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7289.393861038299,1745.3302412366888,True,True,calibrated permanent-membership contraction
+4,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6949.455611228092,1501.332478370775,True,True,calibrated permanent-membership contraction
+4,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12350.368042710488,1579.4117169169924,True,True,calibrated permanent-membership contraction
+4,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12356.153287768226,1681.5154460997262,True,True,calibrated permanent-membership contraction
+4,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7291.907173589563,1745.3302412366888,True,True,calibrated permanent-membership contraction
 4,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12462.571809394816,1889.579451802542,True,True,calibrated permanent-membership contraction
 4,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12370.687753156535,2116.137734310278,True,True,calibrated permanent-membership contraction
 4,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7948.115112425949,2337.896304581996,True,True,calibrated permanent-membership contraction
@@ -270,10 +270,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 4,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62915.636112574124,31321.25582053259,True,True,optimistic three-replica replacement; PoRep omitted
 4,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94373.4541688612,46981.88373079889,True,True,optimistic three-replica replacement; PoRep omitted
 5,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1463.1602163080577,True,True,calibrated permanent-membership contraction
-5,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6968.887212023916,1496.970112758916,True,True,calibrated permanent-membership contraction
-5,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12386.072526683009,1569.8353016742033,True,True,calibrated permanent-membership contraction
-5,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12362.331014389265,1670.3777965508748,True,True,calibrated permanent-membership contraction
-5,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7300.934103517518,1737.2744883644739,True,True,calibrated permanent-membership contraction
+5,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6991.695913968351,1496.970112758916,True,True,calibrated permanent-membership contraction
+5,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12395.306645992632,1569.8353016742033,True,True,calibrated permanent-membership contraction
+5,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12377.850167531287,1670.3777965508748,True,True,calibrated permanent-membership contraction
+5,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7303.452910324047,1737.2744883644739,True,True,calibrated permanent-membership contraction
 5,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12490.489945960562,1901.314367961783,True,True,calibrated permanent-membership contraction
 5,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12414.605052058501,2147.776119399746,True,True,calibrated permanent-membership contraction
 5,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7976.840436665343,2323.2941511934464,True,True,calibrated permanent-membership contraction
@@ -324,10 +324,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 5,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63027.47351564626,31564.756123374642,True,True,optimistic three-replica replacement; PoRep omitted
 5,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94541.2102734694,47347.134185061965,True,True,optimistic three-replica replacement; PoRep omitted
 6,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1468.6435380271694,True,True,calibrated permanent-membership contraction
-6,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7096.930235705559,1501.383178078675,True,True,calibrated permanent-membership contraction
-6,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12615.007569614168,1579.9582377685206,True,True,calibrated permanent-membership contraction
-6,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12588.701548335066,1670.912273421424,True,True,calibrated permanent-membership contraction
-6,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7434.351020734992,1731.9170177324252,True,True,calibrated permanent-membership contraction
+6,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7120.206690130535,1501.383178078675,True,True,calibrated permanent-membership contraction
+6,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12624.431058850378,1579.9582377685206,True,True,calibrated permanent-membership contraction
+6,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12604.538962568657,1670.912273421424,True,True,calibrated permanent-membership contraction
+6,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7436.921482306207,1731.9170177324252,True,True,calibrated permanent-membership contraction
 6,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12719.01254872209,1891.372838753603,True,True,calibrated permanent-membership contraction
 6,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12626.962429575366,2164.3606024950336,True,True,calibrated permanent-membership contraction
 6,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8103.403637426198,2343.259377217106,True,True,calibrated permanent-membership contraction
@@ -378,10 +378,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 6,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62847.98931233125,31377.595542952797,True,True,optimistic three-replica replacement; PoRep omitted
 6,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94271.98396849688,47066.393314429195,True,True,optimistic three-replica replacement; PoRep omitted
 7,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1458.0956114562066,True,True,calibrated permanent-membership contraction
-7,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6968.629147043326,1485.806292352859,True,True,calibrated permanent-membership contraction
-7,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12380.45779188071,1565.161661560115,True,True,calibrated permanent-membership contraction
-7,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12355.902550076446,1661.2901146819293,True,True,calibrated permanent-membership contraction
-7,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7301.58512761706,1720.449756866491,True,True,calibrated permanent-membership contraction
+7,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6991.422800788108,1485.806292352859,True,True,calibrated permanent-membership contraction
+7,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12389.685818915934,1565.161661560115,True,True,calibrated permanent-membership contraction
+7,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12371.411464349309,1661.2901146819293,True,True,calibrated permanent-membership contraction
+7,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7304.1022726232895,1720.449756866491,True,True,calibrated permanent-membership contraction
 7,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12765.660829656375,1901.1463079137627,True,True,calibrated permanent-membership contraction
 7,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12889.284544072996,2139.6983505404532,True,True,calibrated permanent-membership contraction
 7,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8275.947830378544,2283.1498597136692,True,True,calibrated permanent-membership contraction
@@ -432,10 +432,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 7,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62851.56353137455,31381.491409273407,True,True,optimistic three-replica replacement; PoRep omitted
 7,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94277.34529706184,47072.237113910116,True,True,optimistic three-replica replacement; PoRep omitted
 8,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1459.736592335097,True,True,calibrated permanent-membership contraction
-8,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6909.681212426665,1489.2767502006525,True,True,calibrated permanent-membership contraction
-8,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12283.556706996656,1557.2657639107174,True,True,calibrated permanent-membership contraction
-8,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12260.102983566065,1682.6391250118572,True,True,calibrated permanent-membership contraction
-8,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7239.712002874961,1746.512133770724,True,True,calibrated permanent-membership contraction
+8,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6932.280603259809,1489.2767502006525,True,True,calibrated permanent-membership contraction
+8,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12292.70608655304,1557.2657639107174,True,True,calibrated permanent-membership contraction
+8,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12275.479720397048,1682.6391250118572,True,True,calibrated permanent-membership contraction
+8,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7242.207695071414,1746.512133770724,True,True,calibrated permanent-membership contraction
 8,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12411.320114426237,1897.7997003653809,True,True,calibrated permanent-membership contraction
 8,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12334.462900676172,2134.360494998384,True,True,calibrated permanent-membership contraction
 8,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7917.257980348232,2339.6187522755476,True,True,calibrated permanent-membership contraction
@@ -486,10 +486,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 8,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62944.091784429336,31459.328869198467,True,True,optimistic three-replica replacement; PoRep omitted
 8,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94416.13767664401,47188.9933037977,True,True,optimistic three-replica replacement; PoRep omitted
 9,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1449.7368455882809,True,True,calibrated permanent-membership contraction
-9,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7093.96663952549,1479.3684466881716,True,True,calibrated permanent-membership contraction
-9,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12610.616106093388,1560.4208073027658,True,True,calibrated permanent-membership contraction
-9,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12581.387766249629,1677.5522216139566,True,True,calibrated permanent-membership contraction
-9,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7430.412524946152,1741.0527720341702,True,True,calibrated permanent-membership contraction
+9,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7117.2389561382615,1479.3684466881716,True,True,calibrated permanent-membership contraction
+9,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12620.037920133364,1560.4208073027658,True,True,calibrated permanent-membership contraction
+9,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12597.222365095415,1677.5522216139566,True,True,calibrated permanent-membership contraction
+9,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7432.9825295711735,1741.0527720341702,True,True,calibrated permanent-membership contraction
 9,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12705.728032836176,1884.1115071001316,True,True,calibrated permanent-membership contraction
 9,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12615.783137913153,2105.4018811078,True,True,calibrated permanent-membership contraction
 9,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8093.64063720736,2265.490465634846,True,True,calibrated permanent-membership contraction
@@ -540,10 +540,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 9,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62943.58938777382,31500.733596118986,True,True,optimistic three-replica replacement; PoRep omitted
 9,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94415.38408166074,47251.10039417849,True,True,optimistic three-replica replacement; PoRep omitted
 10,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1471.9812917124418,True,True,calibrated permanent-membership contraction
-10,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7461.283526104473,1500.7606885896328,True,True,calibrated permanent-membership contraction
-10,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,13251.147084886989,1579.2253364649312,True,True,calibrated permanent-membership contraction
-10,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,13221.706118319527,1681.8330630033472,True,True,calibrated permanent-membership contraction
-10,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7453.745537945162,1751.8277651652006,True,True,calibrated permanent-membership contraction
+10,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7485.853841594371,1500.7606885896328,True,True,calibrated permanent-membership contraction
+10,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,13261.09439470153,1579.2253364649312,True,True,calibrated permanent-membership contraction
+10,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,13238.423881994304,1681.8330630033472,True,True,calibrated permanent-membership contraction
+10,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7456.458882967834,1751.8277651652006,True,True,calibrated permanent-membership contraction
 10,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12667.86978012028,1919.7355915902565,True,True,calibrated permanent-membership contraction
 10,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12581.568400610317,2144.0796143180683,True,True,calibrated permanent-membership contraction
 10,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8078.093344227766,2289.864580804944,True,True,calibrated permanent-membership contraction
@@ -594,10 +594,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 10,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62750.81444871589,31383.786384238167,True,True,optimistic three-replica replacement; PoRep omitted
 10,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94126.22167307386,47075.67957635725,True,True,optimistic three-replica replacement; PoRep omitted
 11,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1457.8071063877235,True,True,calibrated permanent-membership contraction
-11,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7137.034124991007,1498.7345265103365,True,True,calibrated permanent-membership contraction
-11,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12860.50488653211,1573.6644896066273,True,True,calibrated permanent-membership contraction
-11,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12830.673089512573,1675.712722614795,True,True,calibrated permanent-membership contraction
-11,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7582.515467748705,1730.7275952770117,True,True,calibrated permanent-membership contraction
+11,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7160.579830583583,1498.7345265103365,True,True,calibrated permanent-membership contraction
+11,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12870.133457603355,1573.6644896066273,True,True,calibrated permanent-membership contraction
+11,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12846.855170768311,1675.712722614795,True,True,calibrated permanent-membership contraction
+11,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7585.141869849242,1730.7275952770117,True,True,calibrated permanent-membership contraction
 11,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12958.733813915445,1882.6912215708535,True,True,calibrated permanent-membership contraction
 11,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12864.5547224071,2121.54080783896,True,True,calibrated permanent-membership contraction
 11,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8257.210936919222,2331.736820114917,True,True,calibrated permanent-membership contraction
@@ -648,10 +648,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 11,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62944.576323383924,31435.160255126895,True,True,optimistic three-replica replacement; PoRep omitted
 11,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94416.8644850759,47152.74038269035,True,True,optimistic three-replica replacement; PoRep omitted
 12,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1467.9765969378122,True,True,calibrated permanent-membership contraction
-12,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6990.5144201302755,1486.9329237252873,True,True,calibrated permanent-membership contraction
-12,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12516.417911928223,1560.2395109987776,True,True,calibrated permanent-membership contraction
-12,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12583.219015204018,1660.788846419528,True,True,calibrated permanent-membership contraction
-12,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7435.010887993469,1736.4850680826155,True,True,calibrated permanent-membership contraction
+12,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7013.390133640778,1486.9329237252873,True,True,calibrated permanent-membership contraction
+12,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12525.834038682795,1560.2395109987776,True,True,calibrated permanent-membership contraction
+12,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12599.04405581797,1660.788846419528,True,True,calibrated permanent-membership contraction
+12,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7437.5793412877465,1736.4850680826155,True,True,calibrated permanent-membership contraction
 12,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12711.008953286719,1888.8962155346828,True,True,calibrated permanent-membership contraction
 12,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12645.374937408717,2146.4128002854277,True,True,calibrated permanent-membership contraction
 12,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8019.117336995536,2322.0962213152343,True,True,calibrated permanent-membership contraction
@@ -702,10 +702,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 12,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62952.35963340709,31486.297211884495,True,True,optimistic three-replica replacement; PoRep omitted
 12,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94428.53945011063,47229.445817826745,True,True,optimistic three-replica replacement; PoRep omitted
 13,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1470.4575233242876,True,True,calibrated permanent-membership contraction
-13,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7050.885756389054,1503.0367908804308,True,True,calibrated permanent-membership contraction
-13,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12527.083277152427,1558.2782635971473,True,True,calibrated permanent-membership contraction
-13,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12503.165959362257,1674.5945981809114,True,True,calibrated permanent-membership contraction
-13,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7386.11182636666,1747.3812024773024,True,True,calibrated permanent-membership contraction
+13,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7073.968198612415,1503.0367908804308,True,True,calibrated permanent-membership contraction
+13,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12536.42822040993,1558.2782635971473,True,True,calibrated permanent-membership contraction
+13,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12518.871366738304,1674.5945981809114,True,True,calibrated permanent-membership contraction
+13,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7388.660862814468,1747.3812024773024,True,True,calibrated permanent-membership contraction
 13,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12626.955415222043,1878.589613880417,True,True,calibrated permanent-membership contraction
 13,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12536.918491752089,2162.7666736697224,True,True,calibrated permanent-membership contraction
 13,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8053.834401758705,2340.789127122707,True,True,calibrated permanent-membership contraction
@@ -756,10 +756,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 13,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63028.94902782201,31420.925840028696,True,True,optimistic three-replica replacement; PoRep omitted
 13,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94543.42354173303,47131.388760043046,True,True,optimistic three-replica replacement; PoRep omitted
 14,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1460.261193381676,True,True,calibrated permanent-membership contraction
-14,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7353.980869283562,1494.5164519366783,True,True,calibrated permanent-membership contraction
-14,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,13064.855699179334,1568.9404914625866,True,True,calibrated permanent-membership contraction
-14,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,13036.28142088063,1669.971739036261,True,True,calibrated permanent-membership contraction
-14,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7273.544591713931,1731.203517672232,True,True,calibrated permanent-membership contraction
+14,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7378.1736831287635,1494.5164519366783,True,True,calibrated permanent-membership contraction
+14,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,13074.650177182788,1568.9404914625866,True,True,calibrated permanent-membership contraction
+14,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,13052.742330577057,1669.971739036261,True,True,calibrated permanent-membership contraction
+14,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7276.040283910383,1731.203517672232,True,True,calibrated permanent-membership contraction
 14,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12391.207809880503,1896.5505967151228,True,True,calibrated permanent-membership contraction
 14,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12304.308827937675,2136.8079166558123,True,True,calibrated permanent-membership contraction
 14,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8297.11199484929,2289.312900065164,True,True,calibrated permanent-membership contraction
@@ -810,10 +810,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 14,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63032.25534737973,31587.043996043463,True,True,optimistic three-replica replacement; PoRep omitted
 14,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94548.3830210696,47380.5659940652,True,True,optimistic three-replica replacement; PoRep omitted
 15,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1456.7019873542936,True,True,calibrated permanent-membership contraction
-15,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6954.894702381236,1505.8580611709954,True,True,calibrated permanent-membership contraction
-15,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12355.450993304952,1556.1047480796915,True,True,calibrated permanent-membership contraction
-15,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12331.413848119939,1688.1917039401783,True,True,calibrated permanent-membership contraction
-15,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7281.105410229464,1729.981750009442,True,True,calibrated permanent-membership contraction
+15,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6977.635095076386,1505.8580611709954,True,True,calibrated permanent-membership contraction
+15,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12364.657457566103,1556.1047480796915,True,True,calibrated permanent-membership contraction
+15,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12346.886523312305,1688.1917039401783,True,True,calibrated permanent-membership contraction
+15,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7283.616673520257,1729.981750009442,True,True,calibrated permanent-membership contraction
 15,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12462.972688461032,1883.7396873855773,True,True,calibrated permanent-membership contraction
 15,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12373.104600746989,2122.948085978878,True,True,calibrated permanent-membership contraction
 15,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7940.006720686618,2315.581281623259,True,True,calibrated permanent-membership contraction
@@ -864,10 +864,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 15,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63089.28776351103,31337.046335665687,True,True,optimistic three-replica replacement; PoRep omitted
 15,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94633.93164526655,47005.56950349854,True,True,optimistic three-replica replacement; PoRep omitted
 16,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1459.8633490344982,True,True,calibrated permanent-membership contraction
-16,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7086.3031128777275,1483.2609276217092,True,True,calibrated permanent-membership contraction
-16,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12592.184979440082,1569.3911532813058,True,True,calibrated permanent-membership contraction
-16,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12568.452088192986,1675.215542513334,True,True,calibrated permanent-membership contraction
-16,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7420.926025615123,1716.305768358585,True,True,calibrated permanent-membership contraction
+16,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7109.523808125663,1483.2609276217092,True,True,calibrated permanent-membership contraction
+16,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12601.585894533553,1569.3911532813058,True,True,calibrated permanent-membership contraction
+16,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12584.251563607886,1675.215542513334,True,True,calibrated permanent-membership contraction
+16,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7423.490329598108,1716.305768358585,True,True,calibrated permanent-membership contraction
 16,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12687.578415147404,1877.93278808835,True,True,calibrated permanent-membership contraction
 16,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12596.363638589037,2123.4414837150894,True,True,calibrated permanent-membership contraction
 16,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8116.757364968989,2296.188718942327,True,True,calibrated permanent-membership contraction
@@ -918,10 +918,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 16,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62894.788007726995,31282.525726662967,True,True,optimistic three-replica replacement; PoRep omitted
 16,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94342.1820115905,46923.78858999445,True,True,optimistic three-replica replacement; PoRep omitted
 17,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1460.1630002646364,True,True,calibrated permanent-membership contraction
-17,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6953.171934980595,1496.409980962695,True,True,calibrated permanent-membership contraction
-17,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12358.03904278609,1575.8009016083872,True,True,calibrated permanent-membership contraction
-17,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12331.142175642044,1678.0592458017302,True,True,calibrated permanent-membership contraction
-17,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7472.369721438862,1741.9706752664113,True,True,calibrated permanent-membership contraction
+17,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6975.915955227318,1496.409980962695,True,True,calibrated permanent-membership contraction
+17,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12367.246975664093,1575.8009016083872,True,True,calibrated permanent-membership contraction
+17,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12346.617319038369,1678.0592458017302,True,True,calibrated permanent-membership contraction
+17,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7474.881385326831,1741.9706752664113,True,True,calibrated permanent-membership contraction
 17,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12819.236121589516,1903.2094981430655,True,True,calibrated permanent-membership contraction
 17,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12727.48433509502,2122.4319677818894,True,True,calibrated permanent-membership contraction
 17,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8170.375855960466,2296.9646391862175,True,True,calibrated permanent-membership contraction
@@ -972,10 +972,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 17,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63176.14316737285,31429.185079082767,True,True,optimistic three-replica replacement; PoRep omitted
 17,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94764.21475105928,47143.77761862415,True,True,optimistic three-replica replacement; PoRep omitted
 18,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1457.783490470217,True,True,calibrated permanent-membership contraction
-18,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6979.445319358056,1489.7103809682344,True,True,calibrated permanent-membership contraction
-18,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12469.995295871422,1579.5390927285728,True,True,calibrated permanent-membership contraction
-18,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12510.1973268396,1681.6311653255261,True,True,calibrated permanent-membership contraction
-18,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7387.528211983078,1729.1619665329563,True,True,calibrated permanent-membership contraction
+18,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7002.293473995573,1489.7103809682344,True,True,calibrated permanent-membership contraction
+18,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12479.344822560004,1579.5390927285728,True,True,calibrated permanent-membership contraction
+18,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12525.910437274968,1681.6311653255261,True,True,calibrated permanent-membership contraction
+18,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7390.078498661363,1729.1619665329563,True,True,calibrated permanent-membership contraction
 18,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12635.752523984162,1893.3758965950135,True,True,calibrated permanent-membership contraction
 18,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12541.362335987062,2155.13676440834,True,True,calibrated permanent-membership contraction
 18,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8064.967504724169,2314.768747162754,True,True,calibrated permanent-membership contraction
@@ -1026,10 +1026,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 18,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62944.33832917152,31420.85074921664,True,True,optimistic three-replica replacement; PoRep omitted
 18,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94416.5074937573,47131.276123824966,True,True,optimistic three-replica replacement; PoRep omitted
 19,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1461.5911770291204,True,True,calibrated permanent-membership contraction
-19,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7257.167154017848,1499.3224695701554,True,True,calibrated permanent-membership contraction
-19,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12888.10239701741,1590.07240568186,True,True,calibrated permanent-membership contraction
-19,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12868.438448070476,1661.9757979485353,True,True,calibrated permanent-membership contraction
-19,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7601.626054189619,1747.5803489494467,True,True,calibrated permanent-membership contraction
+19,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7280.987557897645,1499.3224695701554,True,True,calibrated permanent-membership contraction
+19,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12897.746104579786,1590.07240568186,True,True,calibrated permanent-membership contraction
+19,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12884.645968192224,1661.9757979485353,True,True,calibrated permanent-membership contraction
+19,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7604.256585097202,1747.5803489494467,True,True,calibrated permanent-membership contraction
 19,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12992.330956961436,1885.796707843335,True,True,calibrated permanent-membership contraction
 19,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12901.171702987525,2141.1624535970686,True,True,calibrated permanent-membership contraction
 19,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8274.441912076049,2344.3080389748216,True,True,calibrated permanent-membership contraction
@@ -1080,10 +1080,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 19,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63142.31051038806,31389.554484107695,True,True,optimistic three-replica replacement; PoRep omitted
 19,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94713.46576558209,47084.331726161545,True,True,optimistic three-replica replacement; PoRep omitted
 20,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1455.7197447211215,True,True,calibrated permanent-membership contraction
-20,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6982.323229916631,1501.1306497919525,True,True,calibrated permanent-membership contraction
-20,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12406.68244876902,1584.6462327622758,True,True,calibrated permanent-membership contraction
-20,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12383.939515971826,1662.8543256163182,True,True,calibrated permanent-membership contraction
-20,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7313.894950607553,1748.8905546746425,True,True,calibrated permanent-membership contraction
+20,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7005.162099792826,1501.1306497919525,True,True,calibrated permanent-membership contraction
+20,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12415.928781587412,1584.6462327622758,True,True,calibrated permanent-membership contraction
+20,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12399.479195523201,1662.8543256163182,True,True,calibrated permanent-membership contraction
+20,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7316.417088914139,1748.8905546746425,True,True,calibrated permanent-membership contraction
 20,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12489.639942741942,1915.3150468553206,True,True,calibrated permanent-membership contraction
 20,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12835.195066444185,2164.951880355233,True,True,calibrated permanent-membership contraction
 20,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8493.469231943443,2306.6462292899687,True,True,calibrated permanent-membership contraction
@@ -1134,10 +1134,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 20,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63074.93784984853,31624.448016065868,True,True,optimistic three-replica replacement; PoRep omitted
 20,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94612.40677477281,47436.67202409881,True,True,optimistic three-replica replacement; PoRep omitted
 21,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1458.8772079772964,True,True,calibrated permanent-membership contraction
-21,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7147.883772895987,1482.286073120672,True,True,calibrated permanent-membership contraction
-21,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12703.038302668936,1576.2411013203307,True,True,calibrated permanent-membership contraction
-21,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12677.307971770037,1678.7223216420814,True,True,calibrated permanent-membership contraction
-21,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7486.848857350735,1730.9554845937157,True,True,calibrated permanent-membership contraction
+21,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7171.336078178532,1482.286073120672,True,True,calibrated permanent-membership contraction
+21,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12712.532985250711,1576.2411013203307,True,True,calibrated permanent-membership contraction
+21,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12693.265035793229,1678.7223216420814,True,True,calibrated permanent-membership contraction
+21,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7489.4387384548145,1730.9554845937157,True,True,calibrated permanent-membership contraction
 21,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12806.436751841095,1909.30490060795,True,True,calibrated permanent-membership contraction
 21,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12710.66140129921,2159.102773896246,True,True,calibrated permanent-membership contraction
 21,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8050.4098167763195,2312.790030563328,True,True,calibrated permanent-membership contraction
@@ -1188,10 +1188,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 21,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62924.008953926954,31419.03651152726,True,True,optimistic three-replica replacement; PoRep omitted
 21,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94386.01343089044,47128.5547672909,True,True,optimistic three-replica replacement; PoRep omitted
 22,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1466.287919001465,True,True,calibrated permanent-membership contraction
-22,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7280.35740715955,1490.4587740597535,True,True,calibrated permanent-membership contraction
-22,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12934.720771995337,1576.699275198305,True,True,calibrated permanent-membership contraction
-22,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12908.049172915986,1662.9526657784518,True,True,calibrated permanent-membership contraction
-22,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7627.224892195574,1732.014895515353,True,True,calibrated permanent-membership contraction
+22,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7304.280168564682,1490.4587740597535,True,True,calibrated permanent-membership contraction
+22,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12944.405919075116,1576.699275198305,True,True,calibrated permanent-membership contraction
+22,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12924.32633760211,1662.9526657784518,True,True,calibrated permanent-membership contraction
+22,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7629.866726632494,1732.014895515353,True,True,calibrated permanent-membership contraction
 22,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,13035.5423977341,1895.221601327236,True,True,calibrated permanent-membership contraction
 22,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12935.98810621567,2140.031753432722,True,True,calibrated permanent-membership contraction
 22,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8311.276330327206,2292.8672806813106,True,True,calibrated permanent-membership contraction
@@ -1242,10 +1242,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 22,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62939.90733175932,31404.235119768913,True,True,optimistic three-replica replacement; PoRep omitted
 22,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94409.86099763899,47106.35267965337,True,True,optimistic three-replica replacement; PoRep omitted
 23,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1458.5702550175054,True,True,calibrated permanent-membership contraction
-23,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7269.786330244906,1485.4631675043686,True,True,calibrated permanent-membership contraction
-23,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12912.655041983306,1561.7432644957953,True,True,calibrated permanent-membership contraction
-23,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12885.745108087085,1661.4942675826794,True,True,calibrated permanent-membership contraction
-23,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7613.054350163946,1725.467737494877,True,True,calibrated permanent-membership contraction
+23,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7293.67257837614,1485.4631675043686,True,True,calibrated permanent-membership contraction
+23,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12922.325406638007,1561.7432644957953,True,True,calibrated permanent-membership contraction
+23,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12901.997428961811,1661.4942675826794,True,True,calibrated permanent-membership contraction
+23,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7615.692152373032,1725.467737494877,True,True,calibrated permanent-membership contraction
 23,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12772.96062039706,1878.6956620709864,True,True,calibrated permanent-membership contraction
 23,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12480.239334531856,2132.357499108825,True,True,calibrated permanent-membership contraction
 23,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8012.333228321122,2306.738931948734,True,True,calibrated permanent-membership contraction
@@ -1296,10 +1296,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 23,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62957.313503379344,31396.46420511886,True,True,optimistic three-replica replacement; PoRep omitted
 23,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94435.97025506903,47094.6963076783,True,True,optimistic three-replica replacement; PoRep omitted
 24,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1457.4379776395067,True,True,calibrated permanent-membership contraction
-24,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7068.47849016496,1492.4681589997926,True,True,calibrated permanent-membership contraction
-24,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12559.834335023423,1569.99771664632,True,True,calibrated permanent-membership contraction
-24,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12430.19530294617,1660.4367775552998,True,True,calibrated permanent-membership contraction
-24,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7339.903030627078,1732.7377043840015,True,True,calibrated permanent-membership contraction
+24,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7091.642774416279,1492.4681589997926,True,True,calibrated permanent-membership contraction
+24,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12569.21241208453,1569.99771664632,True,True,calibrated permanent-membership contraction
+24,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12445.888836587037,1660.4367775552998,True,True,calibrated permanent-membership contraction
+24,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7342.437329718237,1732.7377043840015,True,True,calibrated permanent-membership contraction
 24,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12555.279892653769,1878.8196303573795,True,True,calibrated permanent-membership contraction
 24,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12463.734446753679,2141.758125321039,True,True,calibrated permanent-membership contraction
 24,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8001.456016497325,2317.0526984281796,True,True,calibrated permanent-membership contraction
@@ -1350,10 +1350,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 24,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62841.77173119361,31384.960210352576,True,True,optimistic three-replica replacement; PoRep omitted
 24,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94262.6575967904,47077.44031552887,True,True,optimistic three-replica replacement; PoRep omitted
 25,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1469.08086692921,True,True,calibrated permanent-membership contraction
-25,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6972.057653434876,1485.364746971896,True,True,calibrated permanent-membership contraction
-25,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12390.88968899904,1579.7527186725765,True,True,calibrated permanent-membership contraction
-25,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12363.70191488985,1681.9114314276017,True,True,calibrated permanent-membership contraction
-25,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7304.689663167346,1745.7605912780743,True,True,calibrated permanent-membership contraction
+25,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6994.879258132125,1485.364746971896,True,True,calibrated permanent-membership contraction
+25,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12400.129031997376,1579.7527186725765,True,True,calibrated permanent-membership contraction
+25,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12379.229847128436,1681.9114314276017,True,True,calibrated permanent-membership contraction
+25,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7307.209894848542,1745.7605912780743,True,True,calibrated permanent-membership contraction
 25,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12494.753864863933,1911.7683688931236,True,True,calibrated permanent-membership contraction
 25,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12403.276984000171,2160.780130306146,True,True,calibrated permanent-membership contraction
 25,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7964.835503759842,2311.9656111712598,True,True,calibrated permanent-membership contraction
@@ -1404,10 +1404,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 25,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,63051.830174688715,31525.32795057286,True,True,optimistic three-replica replacement; PoRep omitted
 25,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94577.74526203307,47287.9919258593,True,True,optimistic three-replica replacement; PoRep omitted
 26,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1451.9790536637013,True,True,calibrated permanent-membership contraction
-26,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7216.614203351912,1486.1789094480375,True,True,calibrated permanent-membership contraction
-26,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12818.228503819188,1587.9285170192284,True,True,calibrated permanent-membership contraction
-26,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12788.388709926789,1657.8792877842775,True,True,calibrated permanent-membership contraction
-26,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7556.8284003027675,1720.1469825962406,True,True,calibrated permanent-membership contraction
+26,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7240.280424766967,1486.1789094480375,True,True,calibrated permanent-membership contraction
+26,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12827.809790500341,1587.9285170192284,True,True,calibrated permanent-membership contraction
+26,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12804.491323540136,1657.8792877842775,True,True,calibrated permanent-membership contraction
+26,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7559.441904557866,1720.1469825962406,True,True,calibrated permanent-membership contraction
 26,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12889.18961013368,1906.1721596699435,True,True,calibrated permanent-membership contraction
 26,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12384.876320090898,2129.4306694945535,True,True,calibrated permanent-membership contraction
 26,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7949.200239833888,2302.3001415485846,True,True,calibrated permanent-membership contraction
@@ -1458,10 +1458,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 26,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62982.89105534585,31437.663951223454,True,True,optimistic three-replica replacement; PoRep omitted
 26,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94474.33658301877,47156.49592683519,True,True,optimistic three-replica replacement; PoRep omitted
 27,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1465.4931003072859,True,True,calibrated permanent-membership contraction
-27,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,6966.509438894145,1489.812365479077,True,True,calibrated permanent-membership contraction
-27,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12380.887327538958,1582.916984083611,True,True,calibrated permanent-membership contraction
-27,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12357.1265154554,1664.1585176844678,True,True,calibrated permanent-membership contraction
-27,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7300.960688372268,1723.4188441749588,True,True,calibrated permanent-membership contraction
+27,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,6989.303516294858,1489.812365479077,True,True,calibrated permanent-membership contraction
+27,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12390.115526091588,1582.916984083611,True,True,calibrated permanent-membership contraction
+27,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12372.635717985842,1664.1585176844678,True,True,calibrated permanent-membership contraction
+27,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7303.4778801636,1723.4188441749588,True,True,calibrated permanent-membership contraction
 27,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12490.045021795646,1905.2707984038366,True,True,calibrated permanent-membership contraction
 27,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12392.826436142623,2134.3266702798405,True,True,calibrated permanent-membership contraction
 27,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,7952.020410770853,2329.3423017995547,True,True,calibrated permanent-membership contraction
@@ -1512,10 +1512,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 27,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62898.14393288342,31451.88786179274,True,True,optimistic three-replica replacement; PoRep omitted
 27,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94347.21589932512,47177.83179268911,True,True,optimistic three-replica replacement; PoRep omitted
 28,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1454.9352261951792,True,True,calibrated permanent-membership contraction
-28,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7285.040448368156,1488.4969416954577,True,True,calibrated permanent-membership contraction
-28,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12894.917249518287,1574.3255715756804,True,True,calibrated permanent-membership contraction
-28,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12869.33239152398,1676.3593084290794,True,True,calibrated permanent-membership contraction
-28,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7603.024195203676,1724.582008258761,True,True,calibrated permanent-membership contraction
+28,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7308.944646814731,1488.4969416954577,True,True,calibrated permanent-membership contraction
+28,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12904.569284758094,1574.3255715756804,True,True,calibrated permanent-membership contraction
+28,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12885.553907403966,1676.3593084290794,True,True,calibrated permanent-membership contraction
+28,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7605.656997666335,1724.582008258761,True,True,calibrated permanent-membership contraction
 28,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12997.483290110174,1886.3700219513823,True,True,calibrated permanent-membership contraction
 28,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,12898.693579798166,2129.052135066194,True,True,calibrated permanent-membership contraction
 28,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8283.07426446901,2260.1922102751746,True,True,calibrated permanent-membership contraction
@@ -1566,10 +1566,10 @@ seed,method,initial_node_count,active_nodes,exit_count,exit_fraction,block_size_
 28,"Filecoin (3 replicas, no PoRep)",50,15,35,0.7,100,94371840.00000001,62777.052814161114,31406.512608861496,True,True,optimistic three-replica replacement; PoRep omitted
 28,"Filecoin (3 replicas, no PoRep)",50,10,40,0.8,100,62914559.999999985,94165.57922124167,47109.768913292246,True,True,optimistic three-replica replacement; PoRep omitted
 29,Tree-shaped Adaptive-EC,50,50,0,0.0,100,291271150,0.0,1468.7679563045983,True,True,calibrated permanent-membership contraction
-29,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312259860,7122.230333294981,1501.2988896224067,True,True,calibrated permanent-membership contraction
-29,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12653.641746636107,1579.3730536386245,True,True,calibrated permanent-membership contraction
-29,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12631.808564546722,1668.0840053068607,True,True,calibrated permanent-membership contraction
-29,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7461.877317044596,1714.0662107339795,True,True,calibrated permanent-membership contraction
+29,Tree-shaped Adaptive-EC,50,45,5,0.1,100,312816465,7145.578701935713,1501.2988896224067,True,True,calibrated permanent-membership contraction
+29,Tree-shaped Adaptive-EC,50,40,10,0.2,100,299593160,12663.094350394045,1579.3730536386245,True,True,calibrated permanent-membership contraction
+29,Tree-shaped Adaptive-EC,50,35,15,0.3,100,282308950,12647.694909566908,1668.0840053068607,True,True,calibrated permanent-membership contraction
+29,Tree-shaped Adaptive-EC,50,30,20,0.4,100,309806580,7464.457491118761,1714.0662107339795,True,True,calibrated permanent-membership contraction
 29,Tree-shaped Adaptive-EC,50,25,25,0.5,100,291271125,12761.473145880616,1869.651865916414,True,True,calibrated permanent-membership contraction
 29,Tree-shaped Adaptive-EC,50,20,30,0.6,100,262144000,13000.368175534397,2150.173621461737,True,True,calibrated permanent-membership contraction
 29,Tree-shaped Adaptive-EC,50,15,35,0.7,100,299593185,8360.1472698287,2326.69883335338,True,True,calibrated permanent-membership contraction
