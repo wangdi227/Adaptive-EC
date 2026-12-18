@@ -30,7 +30,7 @@ K_COST_A = 0.5              # C_A: storage weight (cost units per MiB)
 K_COST_B = 0.5              # C_B: network weight (cost units per second)
 K_RTT_S = 0.1               # planning round-trip time
 K_BANDWIDTH_B_S = 1e9 / 8   # V: 1 Gbps
-K_PIPELINE_W = 1.0          # w: requests in flight per collection round
+K_PIPELINE_W = 8.0          # w: requests in flight per collection round
 
 
 def k_security_bound(node_count: int) -> int:

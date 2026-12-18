@@ -1,0 +1,19 @@
+{
+  "seed": 20260726,
+  "n": 10,
+  "k": 6,
+  "tag_bytes": 16,
+  "repetitions": 5,
+  "sizes_mib": [
+    1,
+    4
+  ],
+  "encode_mib_s_median": 75.60098727520884,
+  "decode_mib_s_median": 110.00909482269955,
+  "fingerprint_mib_s_median": 11.65450470339525,
+  "correctness_trials": 10,
+  "all_recoveries_correct": true,
+  "all_homomorphic_tags_correct": true,
+  "all_corruptions_rejected": true,
+  "fingerprint_security_note": "Experimental 128-bit linear fingerprint over GF(2^8); algebra/cost prototype, not a formal security proof."
+}

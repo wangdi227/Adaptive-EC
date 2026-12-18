@@ -282,6 +282,13 @@ def churn_scaling(calibration: Calibration, seeds: int = 10) -> list[dict[str, o
                         for node in joined:
                             links[node] = links[min(tree.active_nodes)]
                             full.active_nodes.add(node)
+                        # The baseline must encode over the node set it reports:
+                        # k is chosen for the current width, not for the width
+                        # left behind by the departing nodes.
+                        full.k = min(
+                            len(full.active_nodes),
+                            full.k_policy(len(full.active_nodes)),
+                        )
                         rows.append(
                             {
                                 "sweep": sweep,

@@ -164,7 +164,7 @@ def fig_churn() -> None:
             ax.plot(curve.index, curve.values, color=colour, ls=style, marker=marker,
                     ms=2.2, lw=1.0, label=rf"{concurrency} failure(s)")
     ax.set_xlabel("Membership event")
-    ax.set_ylabel("Network bytes saved (%)")
+    ax.set_ylabel("Network overhead saved (%)")
     ax.set_xticks([1, 2, 4, 6, 8])
     ax.set_ylim(25, 90)
     clean(ax)
