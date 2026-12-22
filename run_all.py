@@ -23,13 +23,13 @@ STEPS = [
     ("table of k and the level profile", "k_table.py"),
     ("sensitivity, storage trade-off, Byzantine churn", "run_revision_experiments.py"),
     ("Figs. 5-11", "make_figures.py"),
-    ("Figs. 12-14", "make_revision_figures.py"),
+    ("revised Figs. 5, 6, 10 and 11", "make_revision_figures.py"),
     ("the numbers of Tables 4-5", "check_numbers.py"),
 ]
 
 QUICK = [
     ("Figs. 5-11", "make_figures.py"),
-    ("Figs. 12-14", "make_revision_figures.py"),
+    ("revised Figs. 5, 6, 10 and 11", "make_revision_figures.py"),
     ("the numbers of Tables 4-5", "check_numbers.py"),
 ]
 
@@ -56,3 +56,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

@@ -1,7 +1,15 @@
-"""Figures added for the second revision round."""
+"""Generate the revised Figs. 5, 6, 10 and 11.
+
+Removes Sia and Storj, adds Han et al. regenerating codes (MSR and MBR) and
+Pyramid Codes (BPC constructed from the same (n,k) MDS code with two local
+groups, one local parity block per group, and the remaining global parities).
+Only the four modified figures are written into the manuscript working copy.
+"""
 
 from __future__ import annotations
 
+import math
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -10,10 +18,17 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.lines import Line2D
 
-RESULTS = Path(__file__).resolve().parent / "results"
-OUT = Path(__file__).resolve().parent / "figures"
-OUT.mkdir(exist_ok=True)
+HERE = Path(__file__).resolve().parent
+WORK = HERE / "figures"
+CODE = HERE
+RESULTS = CODE / "results"
+WORK.mkdir(exist_ok=True)
+sys.path.insert(0, str(CODE))
+
+from model import K_PIPELINE_W, MIB, bft_store_k  # noqa: E402
+from run_scaling_experiments import _link_medians, load_calibration  # noqa: E402
 
 plt.rcParams.update(
     {
@@ -28,179 +43,516 @@ plt.rcParams.update(
         "axes.linewidth": 0.6,
         "xtick.major.width": 0.6,
         "ytick.major.width": 0.6,
-        "xtick.major.size": 2.4,
-        "ytick.major.size": 2.4,
         "legend.frameon": False,
         "pdf.fonttype": 42,
+        "savefig.bbox": "tight",
+        "savefig.pad_inches": 0.02,
     }
 )
 
-BLUE = "#0072B2"
-GREEN = "#009E73"
-ORANGE = "#D55E00"
-GREY = "#555555"
+C = {
+    "Tree-shaped Adaptive-EC": "#009E73",
+    "BFT-Store": "#D55E00",
+    "Dynamic-EC (middle risk)": "#0072B2",
+    "Pyramid": "#CC79A7",
+    "Regen. MSR": "#B2182B",
+    "Regen. MBR": "#4D4D4D",
+    "Filecoin (3 replicas, no PoRep)": "#6A3D9A",
+}
+M = {
+    "Tree-shaped Adaptive-EC": "s",
+    "BFT-Store": "^",
+    "Dynamic-EC (middle risk)": "D",
+    "Pyramid": "o",
+    "Regen. MSR": "*",
+    "Regen. MBR": "X",
+    "Filecoin (3 replicas, no PoRep)": "P",
+}
+L = {
+    "Tree-shaped Adaptive-EC": "Adaptive-EC",
+    "BFT-Store": "BFT-Store",
+    "Dynamic-EC (middle risk)": "Dynamic-EC",
+    "Pyramid": "Pyramid",
+    "Regen. MSR": "Regen. MSR",
+    "Regen. MBR": "Regen. MBR",
+    "Filecoin (3 replicas, no PoRep)": "Filecoin",
+}
+LS = {
+    "Tree-shaped Adaptive-EC": "-",
+    "BFT-Store": (0, (4, 1.5)),
+    "Dynamic-EC (middle risk)": "-",
+    "Pyramid": (0, (4, 1.5, 1, 1.5)),
+    "Regen. MSR": (0, (2, 1.2)),
+    "Regen. MBR": (0, (4, 1.5, 1, 1.5)),
+    "Filecoin (3 replicas, no PoRep)": (0, (5, 2)),
+}
+ORDER = [
+    "Tree-shaped Adaptive-EC",
+    "BFT-Store",
+    "Dynamic-EC (middle risk)",
+    "Pyramid",
+    "Regen. MSR",
+    "Regen. MBR",
+    "Filecoin (3 replicas, no PoRep)",
+]
+ADAPTIVE = "Tree-shaped Adaptive-EC"
 
 
 def clean(ax: plt.Axes) -> None:
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
-    ax.tick_params(direction="out", pad=1.5)
+    ax.grid(axis="y", color="#DDDDDD", linewidth=0.45)
+    ax.set_axisbelow(True)
 
 
-def fig_sensitivity() -> None:
-    df = pd.read_csv(RESULTS / "sensitivity_summary.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.5))
-
-    ax = axes[0]
-    handles = []
-    for node_count, style, marker in ((50, (0, (3, 2)), "o"), (100, "-", "s")):
-        part = df[(df.axis == "w") & (df.node_count == node_count) & (np.isclose(df.block_mib, 100.0))]
-        h, = ax.plot(part.axis_value, part.s_star_mib, color=BLUE, ls=style, marker=marker,
-                     ms=3.2, lw=1.1, label=rf"$n={node_count}$")
-        handles.append(h)
-    ax.set_xscale("log", base=2)
-    ax.set_yscale("log")
-    ax.set_xlabel("Pipeline width $w$")
-    ax.set_ylabel(r"Crossover $S^{*}$ (MiB)")
-    ax.set_xticks([1, 2, 4, 8])
-    ax.set_xticklabels(["1", "2", "4", "8"])
-    clean(ax)
-    ax.legend(handles=handles, loc="lower left", fontsize=6.5, handlelength=1.8,
-              borderaxespad=0.3, labelspacing=0.3)
-    ax.text(0.5, 0.93, "(a)", transform=ax.transAxes, fontsize=8, color=GREY)
-
-    ax = axes[1]
-    handles = []
-    for node_count, style, marker in ((50, (0, (3, 2)), "s"), (100, "-", "o")):
-        part = df[(df.axis == "rtt_ms") & (df.node_count == node_count) & (np.isclose(df.block_mib, 100.0))]
-        h, = ax.plot(part.axis_value, part.s_star_mib, color=ORANGE, ls=style, marker=marker,
-                     ms=3.2, lw=1.1, label=rf"$n={node_count}$")
-        handles.append(h)
-    ax.set_xscale("log")
-    ax.set_yscale("log")
-    ax.set_xlabel("Round-trip time (ms)")
-    ax.set_ylabel(r"Crossover $S^{*}$ (MiB)")
-    ax.set_xticks([10, 50, 100, 200])
-    ax.set_xticklabels(["10", "50", "100", "200"])
-    clean(ax)
-    ax.legend(handles=handles, loc="upper left", fontsize=6.5, handlelength=1.8,
-              borderaxespad=0.3, labelspacing=0.3)
-    ax.text(0.72, 0.08, "(b)", transform=ax.transAxes, fontsize=8, color=GREY)
-    from matplotlib.ticker import NullFormatter, NullLocator
-    ax.xaxis.set_minor_locator(NullLocator())
-    ax.xaxis.set_minor_formatter(NullFormatter())
-
-    fig.tight_layout(pad=0.3, w_pad=0.8)
-    fig.savefig(OUT / "Fig11.pdf")
-    fig.savefig(OUT / "Fig11.png", dpi=400)
-    plt.close(fig)
+def rc_geometry(n: int) -> tuple[int, int]:
+    k = bft_store_k(n)
+    return k, 2 * k - 2
 
 
-def fig_tradeoff() -> None:
-    df = pd.read_csv(RESULTS / "storage_tradeoff.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.5))
-    chosen_k = float(df.loc[df.selected == 1, "k"].iloc[0])
-
-    ax = axes[0]
-    h1, = ax.plot(df.k, df.storage_amp, color=BLUE, lw=1.3, label="Storage amp.")
-    ax.set_xlabel("Data shards $k$ ($n=50$)")
-    ax.set_ylabel("Storage amplification")
-    ax.set_xlim(2, 18.6)
-    ax.set_ylim(0, 27)
-    ax2 = ax.twinx()
-    h2, = ax2.plot(df.k, df.repair_leave_mib, color=GREEN, lw=1.2, ls=(0, (3, 2)),
-                   label="Repair traffic")
-    ax2.set_ylabel("Repair traffic (MiB)")
-    ax2.set_ylim(0, 1800)
-    ax2.spines["top"].set_visible(False)
-    ax2.tick_params(labelsize=7, pad=1.5)
-    for axis in (ax, ax2):
-        axis.axvline(chosen_k, color=GREY, lw=0.7, ls=":")
-    ax.text(chosen_k - 0.5, 21.0, rf"$k^{{*}}={int(chosen_k)}$", fontsize=7.5, color=GREY, ha="right")
-    clean(ax)
-    ax.legend([h1, h2], [h1.get_label(), h2.get_label()], loc="upper center", ncol=2,
-              fontsize=6.2, handlelength=1.5, columnspacing=1.4,
-              bbox_to_anchor=(0.46, 1.0), borderaxespad=0.2)
-    ax.text(0.87, 0.06, "(a)", transform=ax.transAxes, fontsize=8, color=GREY)
-
-    ax = axes[1]
-    ax.plot(df.k, df.cost_over_min, color=ORANGE, marker="o", ms=2.0, lw=1.1)
-    ax.set_yscale("log")
-    ax.set_xlabel("Data shards $k$")
-    ax.set_ylabel(r"Cost $E(k)/E(k^{\ast})$")
-    ax.set_xlim(2, 18.6)
-    ax.axvline(chosen_k, color=GREY, lw=0.7, ls=":")
-    clean(ax)
-    ax.text(0.06, 0.9, "(b)", transform=ax.transAxes, fontsize=8, color=GREY)
-
-    fig.tight_layout(pad=0.25, w_pad=2.2)
-    fig.savefig(OUT / "Fig12.pdf")
-    fig.savefig(OUT / "Fig12.png", dpi=400)
-    plt.close(fig)
+def rc_alpha_beta(block_bytes: float, n: int, kind: str):
+    k, d = rc_geometry(n)
+    if kind == "MSR":
+        alpha = block_bytes / k
+        beta = block_bytes / (k * (d - k + 1))
+    else:
+        symbols = k * d - k * (k - 1) / 2
+        beta = block_bytes / symbols
+        alpha = d * beta
+    return alpha, k, d, beta
 
 
-def fig_churn() -> None:
-    raw = pd.read_csv(RESULTS / "churn_scaling_raw.csv")
-    mask = (
-        (raw["sweep"].to_numpy().astype(str) == "chain_length")
-        & (raw["block_count"].to_numpy() == 64)
-        & (raw["concurrency"].to_numpy() == 1)
-        & (raw["mode"].to_numpy().astype(str) == "graceful")
+def add_new_scaling(summary: pd.DataFrame, calibration) -> pd.DataFrame:
+    rows: list[dict[str, object]] = []
+    points = summary[["sweep", "block_size_mib", "node_count"]].drop_duplicates()
+    for point in points.itertuples(index=False):
+        n = int(point.node_count)
+        block_bytes = float(point.block_size_mib) * MIB
+        for method in ("Regen. MSR", "Regen. MBR", "Pyramid"):
+            vals = {"write_latency_ms": [], "read_latency_ms": [],
+                    "storage_amplification": []}
+            for seed in range(30):
+                upload, download, rtt = _link_medians(n, seed)
+                if method == "Pyramid":
+                    k = bft_store_k(n)
+                    shard = math.ceil(block_bytes / k)
+                    stored = (n + 1) * shard
+                    encode_s = block_bytes / calibration.encode_bytes_s
+                    integrity_s = stored / calibration.fingerprint_bytes_s
+                    write_s = encode_s + integrity_s + shard / upload + rtt
+                    rounds = max(1, math.ceil((k - 1) / K_PIPELINE_W))
+                    read_s = (
+                        block_bytes / calibration.fingerprint_bytes_s
+                        + block_bytes / calibration.decode_bytes_s
+                        + shard / download
+                        + rounds * rtt
+                    )
+                else:
+                    kind = method.replace("Regen. ", "")
+                    alpha, k, _, _ = rc_alpha_beta(block_bytes, n, kind)
+                    stored = n * alpha + 28 * n
+                    encode_s = block_bytes / calibration.encode_bytes_s
+                    integrity_s = stored / calibration.fingerprint_bytes_s
+                    write_s = encode_s + integrity_s + alpha / upload + rtt
+                    downloaded = k * alpha
+                    read_s = (
+                        downloaded / calibration.fingerprint_bytes_s
+                        + downloaded / calibration.decode_bytes_s
+                        + alpha / download
+                        + max(1, math.ceil((k - 1) / K_PIPELINE_W)) * rtt
+                    )
+                vals["write_latency_ms"].append(write_s * 1000)
+                vals["read_latency_ms"].append(read_s * 1000)
+                vals["storage_amplification"].append(stored / block_bytes)
+            for metric, series in vals.items():
+                rows.append(
+                    {
+                        "sweep": point.sweep,
+                        "method": method,
+                        "block_size_mib": point.block_size_mib,
+                        "node_count": point.node_count,
+                        "metric": metric,
+                        "mean": float(np.mean(series)),
+                        "ci95_low": np.nan,
+                        "ci95_high": np.nan,
+                    }
+                )
+    return pd.concat([summary, pd.DataFrame(rows)], ignore_index=True)
+
+
+HEIGHT_COLORS = ["#66C2A5", "#2CA25F", "#009E73", "#006D4E", "#004C38"]
+HEIGHT_MARKERS = ["o", "s", "^", "D", "v"]
+MAX_HEIGHT = 4
+
+
+def _tree_k(block_mib: float, n: int) -> int:
+    """Parameter rule of the manuscript for one tree node."""
+    k_max = bft_store_k(n)
+    best_k, best_cost = 1, math.inf
+    for k in range(1, k_max + 1):
+        storage = 0.5 * n * block_mib / k
+        network = 0.5 * 1.5 * (k - 1) / 8.0 * (
+            0.1 + block_mib * 8.0 / (1000.0 * k)
+        )
+        if storage + network < best_cost:
+            best_cost, best_k = storage + network, k
+    return best_k
+
+
+def _read_by_height(block_mib: float, n: int, seed: int, calibration) -> list[float]:
+    block_bytes = block_mib * MIB
+    k0 = _tree_k(block_mib, n)
+    _, download, rtt = _link_medians(n, seed)
+    shard0 = math.ceil(block_bytes / k0)
+    current = (
+        block_bytes / calibration.fingerprint_bytes_s
+        + block_bytes / calibration.decode_bytes_s
+        + shard0 / download
+        + max(1, math.ceil(k0 / 32)) * rtt
     )
-    depth = raw[mask].groupby("event")[["tree_depth", "tree_storage_mib", "full_storage_mib"]].mean()
+    values = [current]
+    parent_shard = shard0
+    for level in range(1, MAX_HEIGHT + 1):
+        n_l = max(1, n - level)
+        k_l = _tree_k(parent_shard / MIB, n_l)
+        shard_l = math.ceil(parent_shard / k_l)
+        current += (
+            parent_shard / calibration.fingerprint_bytes_s
+            + parent_shard / calibration.decode_bytes_s
+            + shard_l / download
+            + max(1, math.ceil(k_l / 32)) * rtt
+        )
+        values.append(current)
+        parent_shard = shard_l
+    return values
 
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.5))
 
-    ax = axes[0]
-    for concurrency, colour, marker in ((1, BLUE, "o"), (2, GREEN, "s"), (4, ORANGE, "^")):
-        for mode, style, tag in (("graceful", "-", "graceful"),):
-            sel = raw[
-                (raw["sweep"].to_numpy().astype(str) == "chain_length")
-                & (raw["block_count"].to_numpy() == 64)
-                & (raw["concurrency"].to_numpy() == concurrency)
-                & (raw["mode"].to_numpy().astype(str) == mode)
-            ]
-            curve = sel.groupby("event")["bytes_saved"].mean() * 100
-            ax.plot(curve.index, curve.values, color=colour, ls=style, marker=marker,
-                    ms=2.2, lw=1.0, label=rf"{concurrency} failure(s)")
-    ax.set_xlabel("Membership event")
-    ax.set_ylabel("Network overhead saved (%)")
-    ax.set_xticks([1, 2, 4, 6, 8])
-    ax.set_ylim(25, 90)
+def add_read_heights(summary: pd.DataFrame) -> pd.DataFrame:
+    rows: list[dict[str, object]] = []
+    calibration = load_calibration(RESULTS)
+    points = summary[["sweep", "block_size_mib", "node_count"]].drop_duplicates()
+    for point in points.itertuples(index=False):
+        block = float(point.block_size_mib)
+        n = int(point.node_count)
+        values = np.array(
+            [_read_by_height(block, n, seed, calibration) for seed in range(30)],
+            float,
+        ).mean(axis=0)
+        for height, value in enumerate(values):
+            rows.append(
+                {
+                    "sweep": point.sweep,
+                    "height": height,
+                    "block_size_mib": point.block_size_mib,
+                    "node_count": point.node_count,
+                    "read_latency_s": float(value),
+                }
+            )
+    return pd.DataFrame(rows)
+
+
+def draw_read_latency(df: pd.DataFrame) -> None:
+    heights = add_read_heights(df)
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 3.08))
+    panels = [
+        ("block_size", "block_size_mib", r"Block size (MiB), $n=100$"),
+        ("node_count", "node_count", r"Node count $n$, 50 MiB block"),
+    ]
+    for ax, (sweep, xcol, xlabel) in zip(axes, panels):
+        sub = df[(df.metric == "read_latency_ms") & (df.sweep == sweep)]
+
+        # Adaptive-EC at tree heights 0--4.
+        hsub = heights[heights.sweep == sweep]
+        for h in range(MAX_HEIGHT + 1):
+            g = hsub[hsub.height == h].sort_values(xcol)
+            ax.plot(
+                g[xcol], g["read_latency_s"],
+                color=HEIGHT_COLORS[h], lw=1.45 if h == 0 else 1.15,
+                zorder=6,
+            )
+            ax.plot(
+                g[xcol], g["read_latency_s"],
+                ls="none", marker=HEIGHT_MARKERS[h], ms=2.7,
+                mfc=HEIGHT_COLORS[h], mec="white", mew=0.4,
+                markevery=(h % 2, 2), zorder=8,
+            )
+
+        # Other schemes, retaining the styling of the revised Fig. 5.
+        for m in ORDER:
+            if m == ADAPTIVE:
+                continue
+            g = sub[sub.method == m].sort_values(xcol)
+            if g.empty:
+                continue
+            x = g[xcol].to_numpy(float)
+            y = g["mean"].to_numpy(float) / 1000.0
+            if m == "BFT-Store":
+                ax.plot(x, y, color=C[m], lw=1.05, ls=LS[m], zorder=9)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.0, mfc=C[m],
+                        mec="white", mew=0.6, markevery=(1, 3), zorder=11)
+            elif m in ("Regen. MSR", "Pyramid"):
+                ax.plot(x, y, color=C[m], lw=1.15, ls=LS[m], zorder=10)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.3, mfc=C[m],
+                        mec="white", mew=0.4, markevery=(0, 6), zorder=12)
+            elif m == "Regen. MBR":
+                ax.plot(x, y, color=C[m], lw=1.2, ls=LS[m], zorder=7)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.0, mfc=C[m],
+                        mec="white", mew=0.4, markevery=(0, 6), zorder=8)
+            else:
+                ax.plot(x, y, color=C[m], lw=1.1, ls=LS[m], zorder=3)
+                ax.plot(x, y, ls="none", marker=M[m], ms=2.8, mfc=C[m],
+                        mec="white", mew=0.6, markevery=(0, 6), zorder=5)
+        ax.set_xlabel(xlabel)
+        ax.set_ylabel("Read latency (s)")
+        clean(ax)
+
+    handles = [
+        Line2D([0], [0], color=HEIGHT_COLORS[h], lw=1.3,
+               marker=HEIGHT_MARKERS[h], ms=2.7, mfc=HEIGHT_COLORS[h],
+               mec="white", mew=0.35, label=f"Adaptive-EC, height {h}")
+        for h in range(MAX_HEIGHT + 1)
+    ]
+    handles.extend(
+        Line2D([0], [0], color=C[m], lw=1.1, marker=M[m], ms=3.0,
+               mec="white", mew=0.5, ls=LS[m], label=L[m])
+        for m in ORDER if m != ADAPTIVE
+    )
+    fig.legend(handles=handles, loc="lower center", ncol=4,
+               handlelength=1.55, columnspacing=0.95,
+               labelspacing=0.28, borderaxespad=0.0,
+               bbox_to_anchor=(0.5, 0.0))
+    for ax, lab in zip(axes, ("(a)", "(b)")):
+        ax.set_title(lab, loc="left", fontsize=7.0, pad=2)
+    fig.tight_layout(rect=(0.0, 0.20, 1.0, 1.0), w_pad=1.5)
+    fig.savefig(WORK / "Fig8(b).pdf")
+    fig.savefig(WORK / "Fig8(b).png", dpi=400)
+    plt.close(fig)
+
+
+def legend_handles() -> list[Line2D]:
+    return [
+        Line2D([0], [0], color=C[m], lw=1.15, marker=M[m], ms=3.0,
+               mec="white", mew=0.5, ls=LS[m], label=L[m])
+        for m in ORDER
+    ]
+
+
+def draw_latency(df: pd.DataFrame, metric: str, filename: str, ylabel: str) -> None:
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.62))
+    panels = [
+        ("block_size", "block_size_mib", r"Block size (MiB), $n=100$"),
+        ("node_count", "node_count", r"Node count $n$, 50 MiB block"),
+    ]
+    for ax, (sweep, xcol, xlabel) in zip(axes, panels):
+        sub = df[(df.metric == metric) & (df.sweep == sweep)]
+        for m in ORDER:
+            g = sub[sub.method == m].sort_values(xcol)
+            if g.empty:
+                continue
+            x = g[xcol].to_numpy(float)
+            y = g["mean"].to_numpy(float) / 1000.0
+            if m == ADAPTIVE:
+                ax.plot(x, y, color=C[m], lw=1.2, zorder=4)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.0, mfc=C[m],
+                        mec="white", mew=0.6, markevery=(0, 3), zorder=6)
+            elif m == "BFT-Store":
+                ax.plot(x, y, color=C[m], lw=1.05, ls=LS[m], zorder=5)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.0, mfc=C[m],
+                        mec="white", mew=0.6, markevery=(1, 3), zorder=7)
+            elif m in ("Regen. MSR", "Pyramid"):
+                ax.plot(x, y, color=C[m], lw=1.15, ls=LS[m], zorder=8)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.3, mfc=C[m],
+                        mec="white", mew=0.4, markevery=(0, 6), zorder=9)
+            elif m == "Regen. MBR":
+                ax.plot(x, y, color=C[m], lw=1.2, ls=LS[m], zorder=7)
+                ax.plot(x, y, ls="none", marker=M[m], ms=3.0, mfc=C[m],
+                        mec="white", mew=0.4, markevery=(0, 6), zorder=8)
+            else:
+                ax.plot(x, y, color=C[m], lw=1.1, ls=LS[m], zorder=3)
+                ax.plot(x, y, ls="none", marker=M[m], ms=2.8, mfc=C[m],
+                        mec="white", mew=0.6, markevery=(0, 6), zorder=5)
+        ax.set_xlabel(xlabel)
+        ax.set_ylabel(ylabel)
+        clean(ax)
+    axes[0].legend(handles=legend_handles(), loc="upper left", ncol=2,
+                   columnspacing=0.75, handlelength=1.45, labelspacing=0.22,
+                   borderaxespad=0.25, bbox_to_anchor=(0.0, 0.98))
+    for ax, lab in zip(axes, ("(a)", "(b)")):
+        ax.set_title(lab, loc="left", fontsize=7.0, pad=2)
+    fig.tight_layout(w_pad=1.6)
+    fig.savefig(WORK / filename)
+    fig.savefig(WORK / filename.replace(".pdf", ".png"), dpi=400)
+    plt.close(fig)
+
+
+def draw_storage() -> None:
+    blocks = np.array([1, 4, 8, 16, 32, 64, 100])
+    nodes = np.arange(10, 101, 5)
+    labels = [
+        "Adaptive-EC", "BFT-Store", "Dynamic-EC", "Pyramid",
+        "Regen. MSR", "Regen. MBR", "Filecoin",
+    ]
+    keys = [
+        "Adaptive-EC", "BFT-Store", "Dynamic-EC", "Pyramid",
+        "Regen. MSR", "Regen. MBR", "Filecoin",
+    ]
+    colors = {
+        "Adaptive-EC": "#009E73", "BFT-Store": "#D55E00",
+        "Dynamic-EC": "#0072B2", "Pyramid": "#CC79A7",
+        "Regen. MSR": "#B2182B", "Regen. MBR": "#4D4D4D",
+        "Filecoin": "#6A3D9A",
+    }
+    markers = {
+        "Adaptive-EC": "s", "BFT-Store": "^", "Dynamic-EC": "D",
+        "Pyramid": "o", "Regen. MSR": "*", "Regen. MBR": "X",
+        "Filecoin": "+",
+    }
+    linestyles = {
+        "Adaptive-EC": "-", "BFT-Store": "-", "Dynamic-EC": "-",
+        "Pyramid": "-.", "Regen. MSR": "-.", "Regen. MBR": ":",
+        "Filecoin": "--",
+    }
+
+    def total_mib(method: str, n: int, block: float) -> float:
+        f = (n - 1) // 3
+        k = n - 2 * f
+        if method == "Adaptive-EC":
+            meta = (24 * n + 16 * k + 62) / MIB
+            return n / k * block + meta
+        if method == "BFT-Store":
+            return n / k * block
+        if method == "Dynamic-EC":
+            return n / (n - 5 * f / 3) * block
+        if method == "Pyramid":
+            return (n + 1) / k * block
+        if method == "Regen. MSR":
+            return n / k * block + 28 * n / MIB
+        if method == "Regen. MBR":
+            d = 2 * k - 2
+            symbols = k * d - k * (k - 1) / 2
+            return n * d / symbols * block + 28 * n / MIB
+        return 3.0 * block
+
+    fig, ax = plt.subplots(1, 2, figsize=(7.1, 2.85))
+    for s in keys:
+        y = [total_mib(s, 100, b) for b in blocks]
+        y2 = [total_mib(s, n, 50) for n in nodes]
+        lw = 1.0 if s not in ("Pyramid", "Regen. MSR", "Regen. MBR") else 1.15
+        z = 7 if s in ("Pyramid", "Regen. MSR") else 5
+        ax[0].plot(blocks, y, color=colors[s], marker=markers[s], ms=3.2, lw=lw,
+                   ls=linestyles[s], zorder=z)
+        ax[1].plot(nodes, y2, color=colors[s], marker=markers[s], ms=3.0, lw=lw,
+                   ls=linestyles[s], markevery=4, zorder=z)
+    ax[0].set_xlabel("block size (MiB)")
+    ax[0].set_ylabel("bytes stored per block (MiB)")
+    ax[1].set_xlabel("node count")
+    ax[1].set_ylabel("bytes stored per block (MiB)")
+    for a in ax:
+        clean(a)
+        a.tick_params(direction="out", length=2.2, width=0.6)
+    ax[0].set_title("(a)", loc="left", fontsize=7.0, pad=2)
+    ax[1].set_title("(b)", loc="left", fontsize=7.0, pad=2)
+    handles = [
+        Line2D([0], [0], color=colors[s], lw=1.1, marker=markers[s], ms=3.0,
+               mec="white", mew=0.4, ls=linestyles[s], label=s)
+        for s in keys
+    ]
+    fig.legend(handles=handles, loc="upper center", ncol=4,
+               bbox_to_anchor=(0.5, 1.02), handlelength=1.3, columnspacing=1.0,
+               handletextpad=0.4, fontsize=6.2)
+    fig.tight_layout(rect=(0, 0, 1, 0.86), w_pad=1.6)
+    fig.savefig(WORK / "Fig7.pdf")
+    fig.savefig(WORK / "Fig7.png", dpi=400)
+    plt.close(fig)
+
+
+def draw_tolerance() -> None:
+    def tol_adaptive(n: int) -> int:
+        return 2 * (n - 1) / 3
+
+    def tol_dynamic(n: int) -> int:
+        return math.ceil(5 * ((n - 1) // 3) / 3)
+
+    def tol_rc_msr(n: int) -> int:
+        k, d = rc_geometry(n)
+        return math.floor((n - d) / 2)
+
+    def tol_rc_mbr(n: int) -> int:
+        k, _ = rc_geometry(n)
+        return math.floor((n - k) / 2)
+
+    F = {
+        "Adaptive-EC": tol_adaptive,
+        "BFT-Store": tol_adaptive,
+        "Dynamic-EC": tol_dynamic,
+        "Filecoin": lambda n: n - 1,
+        "Regen. MSR": tol_rc_msr,
+        "Regen. MBR": tol_rc_mbr,
+    }
+    colors = {
+        "Adaptive-EC": "#009E73", "BFT-Store": "#D55E00",
+        "Dynamic-EC": "#0072B2", "Filecoin": "#6A3D9A",
+        "Regen. MSR": "#B2182B", "Regen. MBR": "#4D4D4D",
+    }
+    markers = {
+        "Adaptive-EC": "s", "BFT-Store": "^", "Dynamic-EC": "D",
+        "Filecoin": "+", "Regen. MSR": "*", "Regen. MBR": "X",
+    }
+    linestyles = {
+        "Adaptive-EC": "-", "BFT-Store": "-", "Dynamic-EC": "-",
+        "Filecoin": "-", "Regen. MSR": "-.", "Regen. MBR": ":",
+    }
+    order = ["Adaptive-EC", "BFT-Store", "Dynamic-EC", "Filecoin",
+             "Regen. MSR", "Regen. MBR"]
+    ns = list(range(16, 101))
+    ys = {m: [F[m](n) / n for n in ns] for m in order}
+    fig, ax = plt.subplots(figsize=(3.5, 2.7))
+    ax.plot(ns, ys["Adaptive-EC"], color=colors["Adaptive-EC"], lw=1.25, zorder=4)
+    for m in ("Adaptive-EC", "BFT-Store"):
+        ax.plot(ns, ys[m], ls="none", marker=markers[m], ms=3.2, mfc=colors[m],
+                mec="white", mew=0.6,
+                markevery=(0 if m == "Adaptive-EC" else 3, 6), zorder=6)
+    for m in ("Dynamic-EC", "Filecoin"):
+        ax.plot(ns, ys[m], color=colors[m], lw=1.05, zorder=3)
+        ax.plot(ns, ys[m], ls="none", marker=markers[m], ms=3.0, mfc=colors[m],
+                mec="white", mew=0.6, markevery=(0, 6), zorder=5)
+    for m in ("Regen. MSR", "Regen. MBR"):
+        ax.plot(ns, ys[m], color=colors[m], lw=1.2, ls=linestyles[m], zorder=7)
+        ax.plot(ns, ys[m], ls="none", marker=markers[m],
+                ms=3.5 if m == "Regen. MSR" else 3.0,
+                mfc=colors[m], mec="white", mew=0.5,
+                markevery=(0, 6), zorder=8)
+    ax.set_xlabel("node count")
+    ax.set_ylabel("tolerated fraction of nodes")
+    ax.set_xlim(12, 104)
+    ax.set_ylim(0, 1.04)
+    ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
     clean(ax)
-    ax.legend(loc="lower left", fontsize=5.4, handlelength=1.6)
-    ax.text(0.03, 0.94, "(a)", transform=ax.transAxes, fontsize=8, color=GREY)
-
-    ax = axes[1]
-    ax.plot(depth.index, depth.tree_depth, color=BLUE, marker="o", ms=3.0, lw=1.1, label="Depth $D$")
-    ax.set_xlabel("Membership event")
-    ax.set_ylabel("Tree depth $D$")
-    ax.set_xticks([1, 2, 4, 6, 8])
-    ax.set_ylim(-0.2, 4.6)
-    ax2 = ax.twinx()
-    ax2.plot(depth.index, depth.tree_storage_mib, color=ORANGE, marker="s", ms=2.8, lw=1.0,
-             ls=(0, (3, 2)), label="Tree storage")
-    ax2.plot(depth.index, depth.full_storage_mib, color=GREY, lw=0.9, ls=":", label="Full re-encode")
-    ax2.set_ylabel("Stored (MiB)")
-    ax2.set_ylim(0, 560)
-    ax2.spines["top"].set_visible(False)
-    ax2.tick_params(labelsize=6.2)
-    clean(ax)
-    lines = ax.get_lines()[:1] + ax2.get_lines()[:2]
-    ax.legend(lines, [line.get_label() for line in lines], loc="lower left", fontsize=5.2,
-              handlelength=1.4)
-    ax.text(0.03, 0.94, "(b)", transform=ax.transAxes, fontsize=8, color=GREY)
-
-    fig.tight_layout(pad=0.3, w_pad=0.9)
-    fig.savefig(OUT / "Fig13.pdf")
-    fig.savefig(OUT / "Fig13.png", dpi=400)
+    ax.tick_params(direction="out", pad=1.5)
+    handles = [
+        Line2D([0], [0], color=colors[m], lw=1.1, marker=markers[m], ms=3.0,
+               mec="white", mew=0.5, ls=linestyles[m], label=m)
+        for m in order
+    ]
+    ax.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3,
+              frameon=False, handlelength=1.5, columnspacing=0.9,
+              handletextpad=0.4, borderaxespad=0.0, fontsize=6.0)
+    fig.subplots_adjust(left=0.17, right=0.98, top=0.86, bottom=0.20)
+    fig.savefig(WORK / "FigTolC.pdf")
+    fig.savefig(WORK / "FigTolC.png", dpi=400)
     plt.close(fig)
 
 
 def main() -> None:
-    fig_sensitivity()
-    fig_tradeoff()
-    fig_churn()
+    calibration = load_calibration(RESULTS)
+    summary = pd.read_csv(RESULTS / "scaling_summary.csv")
+    summary = summary[~summary.method.isin(["Sia (10/30)", "Storj (29/80)"])]
+    summary = add_new_scaling(summary, calibration)
+    draw_latency(summary, "write_latency_ms", "Fig8(a).pdf", "Write latency (s)")
+    draw_read_latency(summary)
+    draw_storage()
+    draw_tolerance()
+    print("figures written to", WORK)
 
 
 if __name__ == "__main__":
